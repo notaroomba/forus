@@ -50,5 +50,8 @@
     "page_layout_descr_file": ""
   },
   "sheets": [],
-  "text_variables": {}
+  "text_variables": {},
+  "schematic": {
+    "used_designators": "#PWR21-50,C5-33,FB1-2,L3-4,R7-10,U1-2,U7-8"
+  }
 }
