@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliMessageLog>
+    <Task name="PARTrace">
+        <Message>
+            <ID>70001072</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>eclko</Dynamic>
+        </Message>
+    </Task>
+    <Task name="Lattice_Synthesis">
+        <Message>
+            <ID>35002000</ID>
+            <Severity>Info</Severity>
+        </Message>
+        <Message>
+            <ID>35001781</ID>
+            <Severity>Info</Severity>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(335): </Dynamic>
+            <Dynamic>ddr3l</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>335</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(656): </Dynamic>
+            <Dynamic>OR2</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>656</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(30): </Dynamic>
+            <Dynamic>ddr3lmem_sync</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>30</Navigation>
+        </Message>
+        <Message>
+            <ID>35901209</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(327): </Dynamic>
+            <Dynamic>32</Dynamic>
+            <Dynamic>3</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>327</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1677): </Dynamic>
+            <Dynamic>TSHX2DQSA</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1677</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1690): </Dynamic>
+            <Dynamic>ODDRX2DQSB</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1690</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1670): </Dynamic>
+            <Dynamic>TSHX2DQA</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1670</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1684): </Dynamic>
+            <Dynamic>ODDRX2DQA</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1684</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1595): </Dynamic>
+            <Dynamic>DQSBUFM(DQS_LI_DEL_VAL=0)</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1595</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1639): </Dynamic>
+            <Dynamic>IDDRX2DQA</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1639</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1580): </Dynamic>
+            <Dynamic>DELAYG(DEL_MODE=&quot;DQS_ALIGNED_X2&quot;)</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1580</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1608): </Dynamic>
+            <Dynamic>DDRDLLA</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1608</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(761): </Dynamic>
+            <Dynamic>VLO</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>761</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1534): </Dynamic>
+            <Dynamic>CLKDIVF</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1534</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1558): </Dynamic>
+            <Dynamic>ECLKSYNCB</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>1558</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(55): </Dynamic>
+            <Dynamic>BB</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v</Navigation>
+            <Navigation>55</Navigation>
+        </Message>
+        <Message>
+            <ID>35931002</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(364): </Dynamic>
+            <Dynamic>low0</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>364</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(541): </Dynamic>
+            <Dynamic>_6</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>541</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(685): </Dynamic>
+            <Dynamic>_7</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>685</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(688): </Dynamic>
+            <Dynamic>_8</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>688</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(691): </Dynamic>
+            <Dynamic>_9</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>691</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(694): </Dynamic>
+            <Dynamic>_10</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>694</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(697): </Dynamic>
+            <Dynamic>_11</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>697</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(700): </Dynamic>
+            <Dynamic>_12</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>700</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(703): </Dynamic>
+            <Dynamic>_13</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>703</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(706): </Dynamic>
+            <Dynamic>_14</Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>706</Navigation>
+        </Message>
+        <Message>
+            <ID>35935034</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(709): </Dynamic>
+            <Dynamic></Dynamic>
+            <Navigation>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v</Navigation>
+            <Navigation>709</Navigation>
+        </Message>
+        <Message>
+            <ID>35001774</ID>
+            <Severity>Info</Severity>
+            <Dynamic>\Inst_mem_sync/count</Dynamic>
+            <Dynamic>one-hot</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dqs_0</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[7]</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[6]</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[5]</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[4]</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[3]</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[2]</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[1]</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001263</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>dq_0[0]</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/flag_d_1__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/flag_d_0__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_5__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_4__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_3__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_2__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_1__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_0__I_0 gate is stuck at One
+</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001611</ID>
+            <Severity>Warning</Severity>
+        </Message>
+    </Task>
+</BaliMessageLog>

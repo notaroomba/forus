@@ -1,0 +1,46 @@
+----------------------------------------------------------------------
+Report for cell ddr3l.TECH
+Register bits:  19 of 24879 (0.076%)
+I/O cells:      118
+                                  Cell usage:
+                               cell     count   Res Usage(%)
+                                 BB         9          100.0
+                            CLKDIVF         1          100.0
+                            DDRDLLA         1          100.0
+                             DELAYG         8          100.0
+                            DQSBUFM         1          100.0
+                          ECLKSYNCB         1          100.0
+                            FD1P3AX         5          100.0
+                            FD1P3AY         1          100.0
+                            FD1S3AX         4          100.0
+                            FD1S3AY         1          100.0
+                            FD1S3IX         7          100.0
+                            FD1S3JX         1          100.0
+                                GSR         1          100.0
+                                 IB        57          100.0
+                          IDDRX2DQA         8          100.0
+                               LUT4        71          100.0
+                                 OB        52          100.0
+                          ODDRX2DQA         8          100.0
+                         ODDRX2DQSB         1          100.0
+                                OR2         1          100.0
+                              PFUMX         6          100.0
+                           TSHX2DQA         1          100.0
+                          TSHX2DQSA         1          100.0
+SUB MODULES
+                      ddr3lmem_sync         1
+                              TOTAL       248
+----------------------------------------------------------------------
+Report for cell ddr3lmem_sync.v1
+Instance Path : Inst_mem_sync
+                                  Cell usage:
+                               cell     count   Res Usage(%)
+                            FD1P3AX         5          100.0
+                            FD1P3AY         1          100.0
+                            FD1S3AX         4          100.0
+                            FD1S3AY         1          100.0
+                            FD1S3IX         7          100.0
+                            FD1S3JX         1          100.0
+                               LUT4        69           97.2
+                              PFUMX         6          100.0
+                              TOTAL        94

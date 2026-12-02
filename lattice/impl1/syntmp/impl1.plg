@@ -1,0 +1,14 @@
+@P:  Worst Slack : -0.499
+@P:  ddr3l|sync_clk - Estimated Frequency : 300.8 MHz
+@P:  ddr3l|sync_clk - Requested Frequency : 353.8 MHz
+@P:  ddr3l|sync_clk - Estimated Period : 3.325
+@P:  ddr3l|sync_clk - Requested Period : 2.826
+@P:  ddr3l|sync_clk - Slack : -0.499
+@P:  System - Estimated Frequency : 327.8 MHz
+@P:  System - Requested Frequency : 385.6 MHz
+@P:  System - Estimated Period : 3.051
+@P:  System - Requested Period : 2.593
+@P:  System - Slack : -0.458
+@P:  Total Area : 46.0
+@P:  Total Area : 0.0
+@P:  CPU Time : 0h:00m:03s

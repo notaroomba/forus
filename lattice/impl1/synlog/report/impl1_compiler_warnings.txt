@@ -1,0 +1,3 @@
+@W: CG286 :"C:\Users\kg5in\Documents\GitHub\forus\lattice\ddr3l\ddr3l.v":155:2:155:5|Case statement has both a full_case directive and a default clause -- ignoring full_case directive.
+@W: CL177 :"C:\Users\kg5in\Documents\GitHub\forus\lattice\ddr3l\ddr3l.v":135:0:135:5|Sharing sequential element ddr_rst_d1 and merging dll_rst. Add a syn_preserve attribute to the element to prevent sharing.
+

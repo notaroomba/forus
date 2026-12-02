@@ -1,0 +1,39 @@
+SCUBA, Version Diamond (64-bit) 3.14.0.75.2
+Wed Dec 02 17:26:24 2026
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+    Issued command   : C:\lscc\diamond\3.14\ispfpga\bin\nt64\scuba.exe -w -n ddr3l -lang verilog -synth lse -bus_exp 7 -bb -arch sa5p00 -type iol -mode DDR3L -io_type SSTL135_I -freq_in 400 -gear 4 -dqs 1 8 -dqs_diff -dqs_deli -257 -dqs_delo -257 -dqs_perside 4 -fdc C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.fdc 
+    Circuit name     : ddr3l
+    Module type      : iol
+    Module Version   : 5.8
+    Ports            : 
+	Inputs       : clkop, datatri_0[1:0], dqso_0[1:0], dqstri_0[1:0], dyndelay_0[7:0], pause_data, pll_lock, read_0[1:0], readclksel_0[2:0], sync_clk, sync_reset, update, dataout_0i[31:0]
+	Outputs      : burstdet_0, datavalid_0, dcntl[7:0], ready, sclk, datain_0o[31:0], qwl_0[7:0]
+	Inouts       : dqs_0, dq_0[7:0]
+    I/O buffer       : not inserted
+    EDIF output      : ddr3l.edn
+    Verilog output   : ddr3l.v
+    Verilog template : ddr3l_tmpl.v
+    Verilog purpose  : for synthesis and simulation
+    Bus notation     : big endian
+    Report output    : ddr3l.srp
+    Element Usage    :
+            OR2 : 1
+             BB : 9
+        DDRDLLA : 1
+         DELAYG : 8
+      IDDRX2DQA : 8
+      ODDRX2DQA : 8
+     ODDRX2DQSB : 1
+       TSHX2DQA : 1
+      TSHX2DQSA : 1
+        CLKDIVF : 1
+      ECLKSYNCB : 1
+        DQSBUFM : 1
+    Estimated Resource Usage:
+            LUT : 1

@@ -1,0 +1,36 @@
+#Start recording tcl command: 12/2/2026 16:54:01
+#Project Location: C:/Users/kg5in/Documents/GitHub/forus/lattice; Project name: Forus
+prj_project new -name "Forus" -impl "impl1" -dev LFE5U-25F-7BG256I -synthesis "lse"
+prj_project save
+prj_src add "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.ipx"
+prj_src add "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.edn" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.ipx" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.lpc" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.v" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l_tmpl.v"
+prj_src remove "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.ipx" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.edn" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.lpc" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l.v" "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l_tmpl.v"
+set currentPath [pwd];set tmp_autopath $auto_path
+cd "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l"
+source "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/generate_core.tcl"
+set auto_path $tmp_autopath;cd $currentPath
+prj_src add "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+launch_synplify_prj impl1
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+set currentPath [pwd];set tmp_autopath $auto_path
+cd "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l"
+source "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/generate_core.tcl"
+set auto_path $tmp_autopath;cd $currentPath
+launch_synplify_prj impl1
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+set currentPath [pwd];set tmp_autopath $auto_path
+cd "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l"
+source "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/generate_core.tcl"
+set auto_path $tmp_autopath;cd $currentPath
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+set currentPath [pwd];set tmp_autopath $auto_path
+cd "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l"
+source "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/generate_core.tcl"
+set auto_path $tmp_autopath;cd $currentPath
+#Stop recording: 12/2/2026 17:21:04

@@ -1,0 +1,10 @@
+
+fsm_encoding {513501351} sequential
+
+fsm_state_encoding {513501351} 00 {00}
+
+fsm_state_encoding {513501351} 01 {01}
+
+fsm_state_encoding {513501351} 10 {10}
+
+fsm_registers {513501351} {flag[1]}  {flag[0]} 

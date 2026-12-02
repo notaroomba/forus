@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliProject version="3.2" title="Forus" device="LFE5U-25F-7BG256I" default_implementation="impl1">
+    <Options/>
+    <Implementation title="impl1" dir="impl1" description="impl1" synthesis="lse" default_strategy="Strategy1">
+        <Options def_top="ddr3l"/>
+        <Source name="ddr3l/ddr3l.sbx" type="sbx" type_short="SBX">
+            <Options top_module="ddr3l"/>
+        </Source>
+        <Source name="Forus.lpf" type="Logic Preference" type_short="LPF">
+            <Options/>
+        </Source>
+        <Source name="impl1/impl1.xcf" type="Programming Project File" type_short="Programming">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="Forus1.sty"/>
+</BaliProject>

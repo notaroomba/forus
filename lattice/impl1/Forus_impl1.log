@@ -1,0 +1,8 @@
+---- MParTrce Tool Log File ----
+iteration 5_1
+
+par -f Forus_impl1.p2t.tmp0 Forus_impl1_map.ncd Forus_impl1.dir\5_1.dir Forus_impl1.prf -gui -msgset "C:/Users/kg5in/Documents/GitHub/forus/lattice/promote.xml"  
+Copy 5_1.ncd to Forus_impl1.ncd
+
+
+

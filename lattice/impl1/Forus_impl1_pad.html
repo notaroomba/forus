@@ -1,0 +1,574 @@
+<HTML>
+<HEAD><TITLE>PAD Specification File</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Pad"></A>PAD Specification File
+***************************
+
+PART TYPE:        LFE5U-25F
+Performance Grade:      7
+PACKAGE:          CABGA256
+Package Status:                     Final          Version 1.44
+
+Wed Dec 02 17:26:42 2026
+
+Pinout by Port Name:
++-----------------+----------+-----------------+-------+-----------+-----------------------------------------+
+| Port Name       | Pin/Bank | Buffer Type     | Site  | BC Enable | Properties                              |
++-----------------+----------+-----------------+-------+-----------+-----------------------------------------+
+| SA_VCCIO_K5_1   | K5/6     | UVCCIO_OUT      | PL29B |           | DRIVE:16mA CLAMP:ON SLEW:FAST           |
+| SA_VCCIO_M3_0   | M3/6     | UVCCIO_OUT      | PL32D |           | DRIVE:16mA CLAMP:ON SLEW:FAST           |
+| VREF1_BANK_6    | R1/6     |                 | PL35B |           | VREF1_DRIVER                            |
+| burstdet_0      | C3/7     | LVCMOS25_OUT    | PL2C  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| clkop           | K1/7     | LVCMOS25_IN     | PL23C |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| datain_0o[0]    | D4/0     | LVCMOS25_OUT    | PT9B  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[10]   | H3/7     | LVCMOS25_OUT    | PL14D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[11]   | B2/7     | LVCMOS25_OUT    | PL2B  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[12]   | J5/7     | LVCMOS25_OUT    | PL17D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[13]   | A9/1     | LVCMOS25_OUT    | PT42A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[14]   | T15/3    | LVCMOS25_OUT    | PR38D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[15]   | N12/3    | LVCMOS25_OUT    | PR44D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[16]   | C5/0     | LVCMOS25_OUT    | PT15A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[17]   | A4/0     | LVCMOS25_OUT    | PT6B  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[18]   | F1/7     | LVCMOS25_OUT    | PL14A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[19]   | M16/3    | LVCMOS25_OUT    | PR26C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[1]    | H4/7     | LVCMOS25_OUT    | PL17B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[20]   | A8/0     | LVCMOS25_OUT    | PT29B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[21]   | J4/7     | LVCMOS25_OUT    | PL17C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[22]   | P13/3    | LVCMOS25_OUT    | PR41A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[23]   | B6/0     | LVCMOS25_OUT    | PT22B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[24]   | K3/7     | LVCMOS25_OUT    | PL20D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[25]   | B9/1     | LVCMOS25_OUT    | PT38A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[26]   | H5/7     | LVCMOS25_OUT    | PL17A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[27]   | A2/0     | LVCMOS25_OUT    | PT4A  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[28]   | K12/3    | LVCMOS25_OUT    | PR29B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[29]   | P14/3    | LVCMOS25_OUT    | PR38B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[2]    | E6/0     | LVCMOS25_OUT    | PT20A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[30]   | P16/3    | LVCMOS25_OUT    | PR35A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[31]   | G5/7     | LVCMOS25_OUT    | PL11A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[3]    | B3/0     | LVCMOS25_OUT    | PT4B  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[4]    | E9/1     | LVCMOS25_OUT    | PT40B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[5]    | M12/3    | LVCMOS25_OUT    | PR44C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[6]    | E7/0     | LVCMOS25_OUT    | PT24A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[7]    | N13/3    | LVCMOS25_OUT    | PR38A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[8]    | D8/1     | LVCMOS25_OUT    | PT33B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| datain_0o[9]    | C10/1    | LVCMOS25_OUT    | PT44B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dataout_0i[0]   | A6/0     | LVCMOS25_IN     | PT18B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[10]  | G1/7     | LVCMOS25_IN     | PL20A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[11]  | B5/0     | LVCMOS25_IN     | PT15B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[12]  | A5/0     | LVCMOS25_IN     | PT18A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[13]  | L15/3    | LVCMOS25_IN     | PR26B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[14]  | K13/3    | LVCMOS25_IN     | PR29A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[15]  | R12/3    | LVCMOS25_IN     | PR44A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[16]  | A3/0     | LVCMOS25_IN     | PT6A  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[17]  | F3/7     | LVCMOS25_IN     | PL5D  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[18]  | J3/7     | LVCMOS25_IN     | PL20C |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[19]  | E4/0     | LVCMOS25_IN     | PT9A  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[1]   | E2/7     | LVCMOS25_IN     | PL8B  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[20]  | C9/1     | LVCMOS25_IN     | PT38B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[21]  | R16/3    | LVCMOS25_IN     | PR35B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[22]  | M7/8     | LVCMOS25_IN     | PB9B  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[23]  | M15/3    | LVCMOS25_IN     | PR26D |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[24]  | G4/7     | LVCMOS25_IN     | PL11B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[25]  | G2/7     | LVCMOS25_IN     | PL14B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[26]  | D9/1     | LVCMOS25_IN     | PT40A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[27]  | F5/7     | LVCMOS25_IN     | PL8D  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[28]  | P15/3    | LVCMOS25_IN     | PR32B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[29]  | L12/3    | LVCMOS25_IN     | PR29D |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[2]   | B4/0     | LVCMOS25_IN     | PT11B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[30]  | R14/3    | LVCMOS25_IN     | PR41B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[31]  | N14/3    | LVCMOS25_IN     | PR35D |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[3]   | D6/0     | LVCMOS25_IN     | PT20B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[4]   | N16/3    | LVCMOS25_IN     | PR32A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[5]   | M13/3    | LVCMOS25_IN     | PR35C |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[6]   | E5/0     | LVCMOS25_IN     | PT13A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[7]   | R13/3    | LVCMOS25_IN     | PR41C |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[8]   | C8/1     | LVCMOS25_IN     | PT35A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dataout_0i[9]   | D5/0     | LVCMOS25_IN     | PT13B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| datatri_0[0]    | J1/7     | LVCMOS25_IN     | PL23A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| datatri_0[1]    | J2/7     | LVCMOS25_IN     | PL23B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| datavalid_0     | B1/7     | LVCMOS25_OUT    | PL2A  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[0]        | R7/8     | LVCMOS25_OUT    | PB6A  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[1]        | R6/8     | LVCMOS25_OUT    | PB4B  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[2]        | P7/8     | LVCMOS25_OUT    | PB6B  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[3]        | N7/8     | LVCMOS25_OUT    | PB9A  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[4]        | N8/8     | LVCMOS25_OUT    | PB15A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[5]        | T6/8     | LVCMOS25_OUT    | PB4A  |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[6]        | M8/8     | LVCMOS25_OUT    | PB15B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dcntl[7]        | T7/8     | LVCMOS25_OUT    | PB11A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dq_0[0]         | M2/6     | SSTL135_I_BIDI  | PL26D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dq_0[1]         | K4/6     | SSTL135_I_BIDI  | PL29A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dq_0[2]         | L4/6     | SSTL135_I_BIDI  | PL29C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dq_0[3]         | L5/6     | SSTL135_I_BIDI  | PL29D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dq_0[4]         | L3/6     | SSTL135_I_BIDI  | PL32C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dq_0[5]         | P1/6     | SSTL135_I_BIDI  | PL35A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dq_0[6]         | M4/6     | SSTL135_I_BIDI  | PL35C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dq_0[7]         | N3/6     | SSTL135_I_BIDI  | PL35D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW VREF1_LOAD |
+| dqs_0           | N1/6     | SSTL135D_I_BIDI | PL32A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| dqso_0[0]       | L14/3    | LVCMOS25_IN     | PR32C |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dqso_0[1]       | F4/7     | LVCMOS25_IN     | PL8C  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dqstri_0[0]     | E3/7     | LVCMOS25_IN     | PL5C  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dqstri_0[1]     | A10/1    | LVCMOS25_IN     | PT42B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[0]   | C6/0     | LVCMOS25_IN     | PT22A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[1]   | C7/0     | LVCMOS25_IN     | PT27A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[2]   | D1/7     | LVCMOS25_IN     | PL8A  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[3]   | C1/7     | LVCMOS25_IN     | PL5A  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[4]   | C2/7     | LVCMOS25_IN     | PL5B  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[5]   | D3/7     | LVCMOS25_IN     | PL2D  |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[6]   | B8/1     | LVCMOS25_IN     | PT35B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| dyndelay_0[7]   | K2/7     | LVCMOS25_IN     | PL23D |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| pause_data      | T14/3    | LVCMOS25_IN     | PR41D |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| pll_lock        | M9/8     | LVCMOS25_IN     | PB18A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| qwl_0[0]        | H2/7     | LVCMOS25_OUT    | PL20B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| qwl_0[1]        | F2/7     | LVCMOS25_OUT    | PL11C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| qwl_0[2]        | D7/0     | LVCMOS25_OUT    | PT24B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| qwl_0[3]        | G3/7     | LVCMOS25_OUT    | PL14C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| qwl_0[4]        | C4/0     | LVCMOS25_OUT    | PT11A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| qwl_0[5]        | R15/3    | LVCMOS25_OUT    | PR38C |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| qwl_0[6]        | R8/8     | LVCMOS25_OUT    | PB13A |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| qwl_0[7]        | E1/7     | LVCMOS25_OUT    | PL11D |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| read_0[0]       | L13/3    | LVCMOS25_IN     | PR29C |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| read_0[1]       | E8/1     | LVCMOS25_IN     | PT33A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| readclksel_0[0] | B10/1    | LVCMOS25_IN     | PT44A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| readclksel_0[1] | M14/3    | LVCMOS25_IN     | PR32D |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| readclksel_0[2] | B7/0     | LVCMOS25_IN     | PT27B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| ready           | P8/8     | LVCMOS25_OUT    | PB13B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| sclk            | G15/2    | LVCMOS25_OUT    | PR14B |           | DRIVE:8mA CLAMP:ON SLEW:SLOW            |
+| sync_clk        | A7/0     | LVCMOS25_IN     | PT29A |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| sync_reset      | T8/8     | LVCMOS25_IN     | PB11B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
+| update          | T13/3    | LVCMOS25_IN     | PR44B |           | PULL:DOWN CLAMP:ON HYSTERESIS:ON        |
++-----------------+----------+-----------------+-------+-----------+-----------------------------------------+
+
+Vccio by Bank:
++------+-------+
+| Bank | Vccio |
++------+-------+
+| 0    | 2.5V  |
+| 1    | 2.5V  |
+| 2    | 2.5V  |
+| 3    | 2.5V  |
+| 6    | 1.35V |
+| 7    | 2.5V  |
+| 8    | 2.5V  |
++------+-------+
+
+
+<A name="pad_vref"></A><B><U><big>Vref by Bank:</big></U></B>
++--------------+-----+--------------------+--------------------------------+
+| Vref         | Pin | Bank # / Vref #    | Load(s)                        |
++--------------+-----+--------------------+--------------------------------+
+| VREF1_BANK_6 | R1  | 6 / VREF1 (0.675V) | N3        M4        P1         |
+|              |     |                    | L3        L5        L4         |
+|              |     |                    | K4        M2                   |
++--------------+-----+--------------------+--------------------------------+
+
+<A name="pad_pin"></A><B><U><big>Pinout by Pin Number:</big></U></B>
++----------+-----------------------+------------+-----------------+-------+--------------------------+-----------+
+| Pin/Bank | Pin Info              | Preference | Buffer Type     | Site  | Dual Function            | BC Enable |
++----------+-----------------------+------------+-----------------+-------+--------------------------+-----------+
+| A2/0     | datain_0o[27]         |            | LVCMOS25_OUT    | PT4A  |                          |           |
+| A3/0     | dataout_0i[16]        |            | LVCMOS25_IN     | PT6A  |                          |           |
+| A4/0     | datain_0o[17]         |            | LVCMOS25_OUT    | PT6B  |                          |           |
+| A5/0     | dataout_0i[12]        |            | LVCMOS25_IN     | PT18A |                          |           |
+| A6/0     | dataout_0i[0]         |            | LVCMOS25_IN     | PT18B |                          |           |
+| A7/0     | sync_clk              |            | LVCMOS25_IN     | PT29A | PCLKT0_0                 |           |
+| A8/0     | datain_0o[20]         |            | LVCMOS25_OUT    | PT29B |                          |           |
+| A9/1     | datain_0o[13]         |            | LVCMOS25_OUT    | PT42A |                          |           |
+| A10/1    | dqstri_0[1]           |            | LVCMOS25_IN     | PT42B |                          |           |
+| A11/1    |     unused, PULL:DOWN |            |                 | PT53A |                          |           |
+| A12/1    |     unused, PULL:DOWN |            |                 | PT53B |                          |           |
+| A13/1    |     unused, PULL:DOWN |            |                 | PT65A |                          |           |
+| A14/1    |     unused, PULL:DOWN |            |                 | PT65B |                          |           |
+| A15/1    |     unused, PULL:DOWN |            |                 | PT67B |                          |           |
+| B1/7     | datavalid_0           |            | LVCMOS25_OUT    | PL2A  | LDQ8                     |           |
+| B2/7     | datain_0o[11]         |            | LVCMOS25_OUT    | PL2B  | LDQ8                     |           |
+| B3/0     | datain_0o[3]          |            | LVCMOS25_OUT    | PT4B  |                          |           |
+| B4/0     | dataout_0i[2]         |            | LVCMOS25_IN     | PT11B |                          |           |
+| B5/0     | dataout_0i[11]        |            | LVCMOS25_IN     | PT15B |                          |           |
+| B6/0     | datain_0o[23]         |            | LVCMOS25_OUT    | PT22B |                          |           |
+| B7/0     | readclksel_0[2]       |            | LVCMOS25_IN     | PT27B |                          |           |
+| B8/1     | dyndelay_0[6]         |            | LVCMOS25_IN     | PT35B |                          |           |
+| B9/1     | datain_0o[25]         |            | LVCMOS25_OUT    | PT38A | GR_PCLK1_0               |           |
+| B10/1    | readclksel_0[0]       |            | LVCMOS25_IN     | PT44A |                          |           |
+| B11/1    |     unused, PULL:DOWN |            |                 | PT49A |                          |           |
+| B12/1    |     unused, PULL:DOWN |            |                 | PT56A |                          |           |
+| B13/1    |     unused, PULL:DOWN |            |                 | PT60A |                          |           |
+| B14/1    |     unused, PULL:DOWN |            |                 | PT67A |                          |           |
+| B15/2    |     unused, PULL:DOWN |            |                 | PR2B  | S0_IN/RDQ8               |           |
+| B16/2    |     unused, PULL:DOWN |            |                 | PR2A  | RDQ8                     |           |
+| C1/7     | dyndelay_0[3]         |            | LVCMOS25_IN     | PL5A  | LDQ8                     |           |
+| C2/7     | dyndelay_0[4]         |            | LVCMOS25_IN     | PL5B  | LDQ8                     |           |
+| C3/7     | burstdet_0            |            | LVCMOS25_OUT    | PL2C  | LDQ8                     |           |
+| C4/0     | qwl_0[4]              |            | LVCMOS25_OUT    | PT11A |                          |           |
+| C5/0     | datain_0o[16]         |            | LVCMOS25_OUT    | PT15A |                          |           |
+| C6/0     | dyndelay_0[0]         |            | LVCMOS25_IN     | PT22A |                          |           |
+| C7/0     | dyndelay_0[1]         |            | LVCMOS25_IN     | PT27A | PCLKT0_1                 |           |
+| C8/1     | dataout_0i[8]         |            | LVCMOS25_IN     | PT35A | PCLKT1_0                 |           |
+| C9/1     | dataout_0i[20]        |            | LVCMOS25_IN     | PT38B | GR_PCLK1_1               |           |
+| C10/1    | datain_0o[9]          |            | LVCMOS25_OUT    | PT44B |                          |           |
+| C11/1    |     unused, PULL:DOWN |            |                 | PT49B |                          |           |
+| C12/1    |     unused, PULL:DOWN |            |                 | PT56B |                          |           |
+| C13/1    |     unused, PULL:DOWN |            |                 | PT60B |                          |           |
+| C14/2    |     unused, PULL:DOWN |            |                 | PR2C  | RDQ8                     |           |
+| C15/2    |     unused, PULL:DOWN |            |                 | PR5B  | RDQ8                     |           |
+| C16/2    |     unused, PULL:DOWN |            |                 | PR5A  | RDQ8                     |           |
+| CCLK/8   |                       |            |                 | CCLK  | MCLK/SCK                 |           |
+| D1/7     | dyndelay_0[2]         |            | LVCMOS25_IN     | PL8A  | LDQS8                    |           |
+| D3/7     | dyndelay_0[5]         |            | LVCMOS25_IN     | PL2D  | LDQ8                     |           |
+| D4/0     | datain_0o[0]          |            | LVCMOS25_OUT    | PT9B  |                          |           |
+| D5/0     | dataout_0i[9]         |            | LVCMOS25_IN     | PT13B |                          |           |
+| D6/0     | dataout_0i[3]         |            | LVCMOS25_IN     | PT20B |                          |           |
+| D7/0     | qwl_0[2]              |            | LVCMOS25_OUT    | PT24B | GR_PCLK0_0               |           |
+| D8/1     | datain_0o[8]          |            | LVCMOS25_OUT    | PT33B |                          |           |
+| D9/1     | dataout_0i[26]        |            | LVCMOS25_IN     | PT40A |                          |           |
+| D10/1    |     unused, PULL:DOWN |            |                 | PT47A |                          |           |
+| D11/1    |     unused, PULL:DOWN |            |                 | PT51A |                          |           |
+| D12/1    |     unused, PULL:DOWN |            |                 | PT58A |                          |           |
+| D13/1    |     unused, PULL:DOWN |            |                 | PT62A |                          |           |
+| D14/2    |     unused, PULL:DOWN |            |                 | PR2D  | RDQ8                     |           |
+| D16/2    |     unused, PULL:DOWN |            |                 | PR8A  | RDQS8                    |           |
+| E1/7     | qwl_0[7]              |            | LVCMOS25_OUT    | PL11D | LDQ8                     |           |
+| E2/7     | dataout_0i[1]         |            | LVCMOS25_IN     | PL8B  | LDQSN8                   |           |
+| E3/7     | dqstri_0[0]           |            | LVCMOS25_IN     | PL5C  | LDQ8                     |           |
+| E4/0     | dataout_0i[19]        |            | LVCMOS25_IN     | PT9A  |                          |           |
+| E5/0     | dataout_0i[6]         |            | LVCMOS25_IN     | PT13A |                          |           |
+| E6/0     | datain_0o[2]          |            | LVCMOS25_OUT    | PT20A |                          |           |
+| E7/0     | datain_0o[6]          |            | LVCMOS25_OUT    | PT24A | GR_PCLK0_1               |           |
+| E8/1     | read_0[1]             |            | LVCMOS25_IN     | PT33A | PCLKT1_1                 |           |
+| E9/1     | datain_0o[4]          |            | LVCMOS25_OUT    | PT40B |                          |           |
+| E10/1    |     unused, PULL:DOWN |            |                 | PT47B |                          |           |
+| E11/1    |     unused, PULL:DOWN |            |                 | PT51B |                          |           |
+| E12/1    |     unused, PULL:DOWN |            |                 | PT58B |                          |           |
+| E13/1    |     unused, PULL:DOWN |            |                 | PT62B |                          |           |
+| E14/2    |     unused, PULL:DOWN |            |                 | PR5C  | RDQ8                     |           |
+| E15/2    |     unused, PULL:DOWN |            |                 | PR8B  | RDQSN8                   |           |
+| E16/2    |     unused, PULL:DOWN |            |                 | PR11D | RDQ8                     |           |
+| F1/7     | datain_0o[18]         |            | LVCMOS25_OUT    | PL14A | LDQ20                    |           |
+| F2/7     | qwl_0[1]              |            | LVCMOS25_OUT    | PL11C | LDQ8                     |           |
+| F3/7     | dataout_0i[17]        |            | LVCMOS25_IN     | PL5D  | LDQ8                     |           |
+| F4/7     | dqso_0[1]             |            | LVCMOS25_IN     | PL8C  | LDQ8                     |           |
+| F5/7     | dataout_0i[27]        |            | LVCMOS25_IN     | PL8D  | LDQ8                     |           |
+| F12/2    |     unused, PULL:DOWN |            |                 | PR8D  | RDQ8                     |           |
+| F13/2    |     unused, PULL:DOWN |            |                 | PR8C  | RDQ8                     |           |
+| F14/2    |     unused, PULL:DOWN |            |                 | PR5D  | RDQ8                     |           |
+| F15/2    |     unused, PULL:DOWN |            |                 | PR11C | RDQ8                     |           |
+| F16/2    |     unused, PULL:DOWN |            |                 | PR14A | RDQ20                    |           |
+| G1/7     | dataout_0i[10]        |            | LVCMOS25_IN     | PL20A | GR_PCLK7_1/LDQS20        |           |
+| G2/7     | dataout_0i[25]        |            | LVCMOS25_IN     | PL14B | LDQ20                    |           |
+| G3/7     | qwl_0[3]              |            | LVCMOS25_OUT    | PL14C | VREF1_7/LDQ20            |           |
+| G4/7     | dataout_0i[24]        |            | LVCMOS25_IN     | PL11B | LDQ8                     |           |
+| G5/7     | datain_0o[31]         |            | LVCMOS25_OUT    | PL11A | LDQ8                     |           |
+| G12/2    |     unused, PULL:DOWN |            |                 | PR11A | RDQ8                     |           |
+| G13/2    |     unused, PULL:DOWN |            |                 | PR11B | RDQ8                     |           |
+| G14/2    |     unused, PULL:DOWN |            |                 | PR14C | VREF1_2/RDQ20            |           |
+| G15/2    | sclk                  |            | LVCMOS25_OUT    | PR14B | RDQ20                    |           |
+| G16/2    |     unused, PULL:DOWN |            |                 | PR20A | GR_PCLK2_1/RDQS20        |           |
+| H2/7     | qwl_0[0]              |            | LVCMOS25_OUT    | PL20B | LDQSN20                  |           |
+| H3/7     | datain_0o[10]         |            | LVCMOS25_OUT    | PL14D | LDQ20                    |           |
+| H4/7     | datain_0o[1]          |            | LVCMOS25_OUT    | PL17B | LDQ20                    |           |
+| H5/7     | datain_0o[26]         |            | LVCMOS25_OUT    | PL17A | LDQ20                    |           |
+| H12/2    |     unused, PULL:DOWN |            |                 | PR17A | RDQ20                    |           |
+| H13/2    |     unused, PULL:DOWN |            |                 | PR17B | RDQ20                    |           |
+| H14/2    |     unused, PULL:DOWN |            |                 | PR14D | RDQ20                    |           |
+| H15/2    |     unused, PULL:DOWN |            |                 | PR20B | RDQSN20                  |           |
+| J1/7     | datatri_0[0]          |            | LVCMOS25_IN     | PL23A | PCLKT7_1/LDQ20           |           |
+| J2/7     | datatri_0[1]          |            | LVCMOS25_IN     | PL23B | PCLKC7_1/LDQ20           |           |
+| J3/7     | dataout_0i[18]        |            | LVCMOS25_IN     | PL20C | GR_PCLK7_0/LDQ20         |           |
+| J4/7     | datain_0o[21]         |            | LVCMOS25_OUT    | PL17C | LDQ20                    |           |
+| J5/7     | datain_0o[12]         |            | LVCMOS25_OUT    | PL17D | LDQ20                    |           |
+| J12/2    |     unused, PULL:DOWN |            |                 | PR17D | RDQ20                    |           |
+| J13/2    |     unused, PULL:DOWN |            |                 | PR17C | RDQ20                    |           |
+| J14/2    |     unused, PULL:DOWN |            |                 | PR20C | GR_PCLK2_0/RDQ20         |           |
+| J15/2    |     unused, PULL:DOWN |            |                 | PR23B | PCLKC2_1/RDQ20           |           |
+| J16/2    |     unused, PULL:DOWN |            |                 | PR23A | PCLKT2_1/RDQ20           |           |
+| K1/7     | clkop                 |            | LVCMOS25_IN     | PL23C | PCLKT7_0/LDQ20           |           |
+| K2/7     | dyndelay_0[7]         |            | LVCMOS25_IN     | PL23D | PCLKC7_0/LDQ20           |           |
+| K3/7     | datain_0o[24]         |            | LVCMOS25_OUT    | PL20D | LDQ20                    |           |
+| K4/6     | dq_0[1]               |            | SSTL135_I_BIDI  | PL29A | GR_PCLK6_0/LDQ32         |           |
+| K5/6     | SA_VCCIO_K5_1         |            | UVCCIO_OUT      | PL29B | LDQ32                    |           |
+| K12/3    | datain_0o[28]         |            | LVCMOS25_OUT    | PR29B | RDQ32                    |           |
+| K13/3    | dataout_0i[14]        |            | LVCMOS25_IN     | PR29A | GR_PCLK3_0/RDQ32         |           |
+| K14/2    |     unused, PULL:DOWN |            |                 | PR20D | RDQ20                    |           |
+| K15/2    |     unused, PULL:DOWN |            |                 | PR23D | PCLKC2_0/RDQ20           |           |
+| K16/2    |     unused, PULL:DOWN |            |                 | PR23C | PCLKT2_0/RDQ20           |           |
+| L1/6     |     unused, PULL:DOWN |            |                 | PL26A | PCLKT6_1/LDQ32           |           |
+| L2/6     |     unused, PULL:DOWN |            |                 | PL26B | PCLKC6_1/LDQ32           |           |
+| L3/6     | dq_0[4]               |            | SSTL135_I_BIDI  | PL32C | LDQ32                    |           |
+| L4/6     | dq_0[2]               |            | SSTL135_I_BIDI  | PL29C | GR_PCLK6_1/LDQ32         |           |
+| L5/6     | dq_0[3]               |            | SSTL135_I_BIDI  | PL29D | LDQ32                    |           |
+| L12/3    | dataout_0i[29]        |            | LVCMOS25_IN     | PR29D | RDQ32                    |           |
+| L13/3    | read_0[0]             |            | LVCMOS25_IN     | PR29C | GR_PCLK3_1/RDQ32         |           |
+| L14/3    | dqso_0[0]             |            | LVCMOS25_IN     | PR32C | RDQ32                    |           |
+| L15/3    | dataout_0i[13]        |            | LVCMOS25_IN     | PR26B | PCLKC3_1/RDQ32           |           |
+| L16/3    |     unused, PULL:DOWN |            |                 | PR26A | PCLKT3_1/RDQ32           |           |
+| M1/6     |     unused, PULL:DOWN |            |                 | PL26C | PCLKT6_0/LDQ32           |           |
+| M2/6     | dq_0[0]               |            | SSTL135_I_BIDI  | PL26D | PCLKC6_0/LDQ32           |           |
+| M3/6     | SA_VCCIO_M3_0         |            | UVCCIO_OUT      | PL32D | LDQ32                    |           |
+| M4/6     | dq_0[6]               |            | SSTL135_I_BIDI  | PL35C | LDQ32                    |           |
+| M5/6     |     unused, PULL:DOWN |            |                 | PL44C | LDQ44                    |           |
+| M6/6     |     unused, PULL:DOWN |            |                 | PL47A | LDQ44                    |           |
+| M7/8     | dataout_0i[22]        |            | LVCMOS25_IN     | PB9B  | D2/IO2                   |           |
+| M8/8     | dcntl[6]              |            | LVCMOS25_OUT    | PB15B | DOUT/CSON                |           |
+| M9/8     | pll_lock              |            | LVCMOS25_IN     | PB18A | WRITEN                   |           |
+| M11/3    |     unused, PULL:DOWN |            |                 | PR47A | RDQ44                    |           |
+| M12/3    | datain_0o[5]          |            | LVCMOS25_OUT    | PR44C | RDQ44                    |           |
+| M13/3    | dataout_0i[5]         |            | LVCMOS25_IN     | PR35C | RDQ32                    |           |
+| M14/3    | readclksel_0[1]       |            | LVCMOS25_IN     | PR32D | RDQ32                    |           |
+| M15/3    | dataout_0i[23]        |            | LVCMOS25_IN     | PR26D | PCLKC3_0/RDQ32           |           |
+| M16/3    | datain_0o[19]         |            | LVCMOS25_OUT    | PR26C | PCLKT3_0/RDQ32           |           |
+| N1/6     | dqs_0+                |            | SSTL135D_I_BIDI | PL32A | LDQS32                   |           |
+| N3/6     | dq_0[7]               |            | SSTL135_I_BIDI  | PL35D | LDQ32                    |           |
+| N4/6     |     unused, PULL:DOWN |            |                 | PL38A | LDQ44                    |           |
+| N5/6     |     unused, PULL:DOWN |            |                 | PL44D | LDQ44                    |           |
+| N6/6     |     unused, PULL:DOWN |            |                 | PL47B | LDQ44                    |           |
+| N7/8     | dcntl[3]              |            | LVCMOS25_OUT    | PB9A  | D3/IO3                   |           |
+| N8/8     | dcntl[4]              |            | LVCMOS25_OUT    | PB15A | HOLDN/DI/BUSY/CSSPIN/CEN |           |
+| N11/3    |     unused, PULL:DOWN |            |                 | PR47B | RDQ44                    |           |
+| N12/3    | datain_0o[15]         |            | LVCMOS25_OUT    | PR44D | RDQ44                    |           |
+| N13/3    | datain_0o[7]          |            | LVCMOS25_OUT    | PR38A | RDQ44                    |           |
+| N14/3    | dataout_0i[31]        |            | LVCMOS25_IN     | PR35D | RDQ32                    |           |
+| N16/3    | dataout_0i[4]         |            | LVCMOS25_IN     | PR32A | RDQS32                   |           |
+| P1/6     | dq_0[5]               |            | SSTL135_I_BIDI  | PL35A | LDQ32                    |           |
+| P2/6     | dqs_0-                |            | SSTL135D_I_BIDI | PL32B | LDQSN32                  |           |
+| P3/6     |     unused, PULL:DOWN |            |                 | PL38B | LDQ44                    |           |
+| P4/6     |     unused, PULL:DOWN |            |                 | PL41A | LDQ44                    |           |
+| P5/6     |     unused, PULL:DOWN |            |                 | PL47D | LLC_GPLL0C_IN/LDQ44      |           |
+| P6/6     |     unused, PULL:DOWN |            |                 | PL47C | LLC_GPLL0T_IN/LDQ44      |           |
+| P7/8     | dcntl[2]              |            | LVCMOS25_OUT    | PB6B  | D4/MOSI2/IO4             |           |
+| P8/8     | ready                 |            | LVCMOS25_OUT    | PB13B | CS1N                     |           |
+| P11/3    |     unused, PULL:DOWN |            |                 | PR47C | LRC_GPLL0T_IN/RDQ44      |           |
+| P12/3    |     unused, PULL:DOWN |            |                 | PR47D | LRC_GPLL0C_IN/RDQ44      |           |
+| P13/3    | datain_0o[22]         |            | LVCMOS25_OUT    | PR41A | RDQ44                    |           |
+| P14/3    | datain_0o[29]         |            | LVCMOS25_OUT    | PR38B | RDQ44                    |           |
+| P15/3    | dataout_0i[28]        |            | LVCMOS25_IN     | PR32B | RDQSN32                  |           |
+| P16/3    | datain_0o[30]         |            | LVCMOS25_OUT    | PR35A | RDQ32                    |           |
+| PT31A/0  |     unused, PULL:DOWN |            |                 |       |                          |           |
+| PT31B/0  |     unused, PULL:DOWN |            |                 |       |                          |           |
+| R1/6     | VREF1_BANK_6          |            |                 | PL35B | VREF1_6/LDQ32            |           |
+| R2/6     |     unused, PULL:DOWN |            |                 | PL38C | LDQ44                    |           |
+| R3/6     |     unused, PULL:DOWN |            |                 | PL41B | LDQ44                    |           |
+| R4/6     |     unused, PULL:DOWN |            |                 | PL41C | LDQ44                    |           |
+| R5/6     |     unused, PULL:DOWN |            |                 | PL44A | LDQS44                   |           |
+| R6/8     | dcntl[1]              |            | LVCMOS25_OUT    | PB4B  | D6/IO6                   |           |
+| R7/8     | dcntl[0]              |            | LVCMOS25_OUT    | PB6A  | D5/MISO2/IO5             |           |
+| R8/8     | qwl_0[6]              |            | LVCMOS25_OUT    | PB13A | SN/CSN                   |           |
+| R12/3    | dataout_0i[15]        |            | LVCMOS25_IN     | PR44A | RDQS44                   |           |
+| R13/3    | dataout_0i[7]         |            | LVCMOS25_IN     | PR41C | RDQ44                    |           |
+| R14/3    | dataout_0i[30]        |            | LVCMOS25_IN     | PR41B | RDQ44                    |           |
+| R15/3    | qwl_0[5]              |            | LVCMOS25_OUT    | PR38C | RDQ44                    |           |
+| R16/3    | dataout_0i[21]        |            | LVCMOS25_IN     | PR35B | VREF1_3/RDQ32            |           |
+| T2/6     |     unused, PULL:DOWN |            |                 | PL38D | LDQ44                    |           |
+| T3/6     |     unused, PULL:DOWN |            |                 | PL41D | LDQ44                    |           |
+| T4/6     |     unused, PULL:DOWN |            |                 | PL44B | LDQSN44                  |           |
+| T6/8     | dcntl[5]              |            | LVCMOS25_OUT    | PB4A  | D7/IO7                   |           |
+| T7/8     | dcntl[7]              |            | LVCMOS25_OUT    | PB11A | D1/MISO/IO1              |           |
+| T8/8     | sync_reset            |            | LVCMOS25_IN     | PB11B | D0/MOSI/IO0              |           |
+| T13/3    | update                |            | LVCMOS25_IN     | PR44B | RDQSN44                  |           |
+| T14/3    | pause_data            |            | LVCMOS25_IN     | PR41D | RDQ44                    |           |
+| T15/3    | datain_0o[14]         |            | LVCMOS25_OUT    | PR38D | RDQ44                    |           |
+| TCK/40   |                       |            |                 | TCK   |                          |           |
+| TDI/40   |                       |            |                 | TDI   |                          |           |
+| TDO/40   |                       |            |                 | TDO   |                          |           |
+| TMS/40   |                       |            |                 | TMS   |                          |           |
++----------+-----------------------+------------+-----------------+-------+--------------------------+-----------+
+
+
+List of All Pins' Locate Preferences Based on Final Placement After PAR 
+to Help Users Lock Down ALL the Pins Easily (by Simply Copy & Paste): 
+
+LOCATE  COMP  "SA_VCCIO_K5_1"  SITE  "K5";
+LOCATE  COMP  "SA_VCCIO_M3_0"  SITE  "M3";
+LOCATE  COMP  "burstdet_0"  SITE  "C3";
+LOCATE  COMP  "clkop"  SITE  "K1";
+LOCATE  COMP  "datain_0o[0]"  SITE  "D4";
+LOCATE  COMP  "datain_0o[10]"  SITE  "H3";
+LOCATE  COMP  "datain_0o[11]"  SITE  "B2";
+LOCATE  COMP  "datain_0o[12]"  SITE  "J5";
+LOCATE  COMP  "datain_0o[13]"  SITE  "A9";
+LOCATE  COMP  "datain_0o[14]"  SITE  "T15";
+LOCATE  COMP  "datain_0o[15]"  SITE  "N12";
+LOCATE  COMP  "datain_0o[16]"  SITE  "C5";
+LOCATE  COMP  "datain_0o[17]"  SITE  "A4";
+LOCATE  COMP  "datain_0o[18]"  SITE  "F1";
+LOCATE  COMP  "datain_0o[19]"  SITE  "M16";
+LOCATE  COMP  "datain_0o[1]"  SITE  "H4";
+LOCATE  COMP  "datain_0o[20]"  SITE  "A8";
+LOCATE  COMP  "datain_0o[21]"  SITE  "J4";
+LOCATE  COMP  "datain_0o[22]"  SITE  "P13";
+LOCATE  COMP  "datain_0o[23]"  SITE  "B6";
+LOCATE  COMP  "datain_0o[24]"  SITE  "K3";
+LOCATE  COMP  "datain_0o[25]"  SITE  "B9";
+LOCATE  COMP  "datain_0o[26]"  SITE  "H5";
+LOCATE  COMP  "datain_0o[27]"  SITE  "A2";
+LOCATE  COMP  "datain_0o[28]"  SITE  "K12";
+LOCATE  COMP  "datain_0o[29]"  SITE  "P14";
+LOCATE  COMP  "datain_0o[2]"  SITE  "E6";
+LOCATE  COMP  "datain_0o[30]"  SITE  "P16";
+LOCATE  COMP  "datain_0o[31]"  SITE  "G5";
+LOCATE  COMP  "datain_0o[3]"  SITE  "B3";
+LOCATE  COMP  "datain_0o[4]"  SITE  "E9";
+LOCATE  COMP  "datain_0o[5]"  SITE  "M12";
+LOCATE  COMP  "datain_0o[6]"  SITE  "E7";
+LOCATE  COMP  "datain_0o[7]"  SITE  "N13";
+LOCATE  COMP  "datain_0o[8]"  SITE  "D8";
+LOCATE  COMP  "datain_0o[9]"  SITE  "C10";
+LOCATE  COMP  "dataout_0i[0]"  SITE  "A6";
+LOCATE  COMP  "dataout_0i[10]"  SITE  "G1";
+LOCATE  COMP  "dataout_0i[11]"  SITE  "B5";
+LOCATE  COMP  "dataout_0i[12]"  SITE  "A5";
+LOCATE  COMP  "dataout_0i[13]"  SITE  "L15";
+LOCATE  COMP  "dataout_0i[14]"  SITE  "K13";
+LOCATE  COMP  "dataout_0i[15]"  SITE  "R12";
+LOCATE  COMP  "dataout_0i[16]"  SITE  "A3";
+LOCATE  COMP  "dataout_0i[17]"  SITE  "F3";
+LOCATE  COMP  "dataout_0i[18]"  SITE  "J3";
+LOCATE  COMP  "dataout_0i[19]"  SITE  "E4";
+LOCATE  COMP  "dataout_0i[1]"  SITE  "E2";
+LOCATE  COMP  "dataout_0i[20]"  SITE  "C9";
+LOCATE  COMP  "dataout_0i[21]"  SITE  "R16";
+LOCATE  COMP  "dataout_0i[22]"  SITE  "M7";
+LOCATE  COMP  "dataout_0i[23]"  SITE  "M15";
+LOCATE  COMP  "dataout_0i[24]"  SITE  "G4";
+LOCATE  COMP  "dataout_0i[25]"  SITE  "G2";
+LOCATE  COMP  "dataout_0i[26]"  SITE  "D9";
+LOCATE  COMP  "dataout_0i[27]"  SITE  "F5";
+LOCATE  COMP  "dataout_0i[28]"  SITE  "P15";
+LOCATE  COMP  "dataout_0i[29]"  SITE  "L12";
+LOCATE  COMP  "dataout_0i[2]"  SITE  "B4";
+LOCATE  COMP  "dataout_0i[30]"  SITE  "R14";
+LOCATE  COMP  "dataout_0i[31]"  SITE  "N14";
+LOCATE  COMP  "dataout_0i[3]"  SITE  "D6";
+LOCATE  COMP  "dataout_0i[4]"  SITE  "N16";
+LOCATE  COMP  "dataout_0i[5]"  SITE  "M13";
+LOCATE  COMP  "dataout_0i[6]"  SITE  "E5";
+LOCATE  COMP  "dataout_0i[7]"  SITE  "R13";
+LOCATE  COMP  "dataout_0i[8]"  SITE  "C8";
+LOCATE  COMP  "dataout_0i[9]"  SITE  "D5";
+LOCATE  COMP  "datatri_0[0]"  SITE  "J1";
+LOCATE  COMP  "datatri_0[1]"  SITE  "J2";
+LOCATE  COMP  "datavalid_0"  SITE  "B1";
+LOCATE  COMP  "dcntl[0]"  SITE  "R7";
+LOCATE  COMP  "dcntl[1]"  SITE  "R6";
+LOCATE  COMP  "dcntl[2]"  SITE  "P7";
+LOCATE  COMP  "dcntl[3]"  SITE  "N7";
+LOCATE  COMP  "dcntl[4]"  SITE  "N8";
+LOCATE  COMP  "dcntl[5]"  SITE  "T6";
+LOCATE  COMP  "dcntl[6]"  SITE  "M8";
+LOCATE  COMP  "dcntl[7]"  SITE  "T7";
+LOCATE  COMP  "dq_0[0]"  SITE  "M2";
+LOCATE  COMP  "dq_0[1]"  SITE  "K4";
+LOCATE  COMP  "dq_0[2]"  SITE  "L4";
+LOCATE  COMP  "dq_0[3]"  SITE  "L5";
+LOCATE  COMP  "dq_0[4]"  SITE  "L3";
+LOCATE  COMP  "dq_0[5]"  SITE  "P1";
+LOCATE  COMP  "dq_0[6]"  SITE  "M4";
+LOCATE  COMP  "dq_0[7]"  SITE  "N3";
+LOCATE  COMP  "dqs_0"  SITE  "N1";
+LOCATE  COMP  "dqso_0[0]"  SITE  "L14";
+LOCATE  COMP  "dqso_0[1]"  SITE  "F4";
+LOCATE  COMP  "dqstri_0[0]"  SITE  "E3";
+LOCATE  COMP  "dqstri_0[1]"  SITE  "A10";
+LOCATE  COMP  "dyndelay_0[0]"  SITE  "C6";
+LOCATE  COMP  "dyndelay_0[1]"  SITE  "C7";
+LOCATE  COMP  "dyndelay_0[2]"  SITE  "D1";
+LOCATE  COMP  "dyndelay_0[3]"  SITE  "C1";
+LOCATE  COMP  "dyndelay_0[4]"  SITE  "C2";
+LOCATE  COMP  "dyndelay_0[5]"  SITE  "D3";
+LOCATE  COMP  "dyndelay_0[6]"  SITE  "B8";
+LOCATE  COMP  "dyndelay_0[7]"  SITE  "K2";
+LOCATE  COMP  "pause_data"  SITE  "T14";
+LOCATE  COMP  "pll_lock"  SITE  "M9";
+LOCATE  COMP  "qwl_0[0]"  SITE  "H2";
+LOCATE  COMP  "qwl_0[1]"  SITE  "F2";
+LOCATE  COMP  "qwl_0[2]"  SITE  "D7";
+LOCATE  COMP  "qwl_0[3]"  SITE  "G3";
+LOCATE  COMP  "qwl_0[4]"  SITE  "C4";
+LOCATE  COMP  "qwl_0[5]"  SITE  "R15";
+LOCATE  COMP  "qwl_0[6]"  SITE  "R8";
+LOCATE  COMP  "qwl_0[7]"  SITE  "E1";
+LOCATE  COMP  "read_0[0]"  SITE  "L13";
+LOCATE  COMP  "read_0[1]"  SITE  "E8";
+LOCATE  COMP  "readclksel_0[0]"  SITE  "B10";
+LOCATE  COMP  "readclksel_0[1]"  SITE  "M14";
+LOCATE  COMP  "readclksel_0[2]"  SITE  "B7";
+LOCATE  COMP  "ready"  SITE  "P8";
+LOCATE  COMP  "sclk"  SITE  "G15";
+LOCATE  COMP  "sync_clk"  SITE  "A7";
+LOCATE  COMP  "sync_reset"  SITE  "T8";
+LOCATE  COMP  "update"  SITE  "T13";
+
+#DQSDLL
+LOCATE  COMP  "Inst_DDRDLLA"  SITE  "DDRDLL_BL" ;
+
+LOCATE  VREF  "VREF1_BANK_6"  SITE  "R1"  ;
+
+
+
+PAR: Place And Route Diamond (64-bit) 3.14.0.75.2.
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+Wed Dec 02 17:26:43 2026
+
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

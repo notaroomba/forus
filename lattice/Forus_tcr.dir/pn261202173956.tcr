@@ -1,0 +1,22 @@
+#Start recording tcl command: 12/2/2026 17:21:24
+#Project Location: C:/Users/kg5in/Documents/GitHub/forus/lattice; Project name: Forus
+prj_project open "C:/Users/kg5in/Documents/GitHub/forus/lattice/Forus.ldf"
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+set currentPath [pwd];set tmp_autopath $auto_path
+cd "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l"
+source "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/generate_core.tcl"
+set auto_path $tmp_autopath;cd $currentPath
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+prj_src add -exclude "C:/Users/kg5in/Documents/GitHub/forus/lattice/impl1/impl1.xcf"
+prj_src enable "C:/Users/kg5in/Documents/GitHub/forus/lattice/impl1/impl1.xcf"
+pgr_project close
+sbp_design open -dsgn "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.sbx"
+set currentPath [pwd];set tmp_autopath $auto_path
+cd "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l"
+source "C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/generate_core.tcl"
+set auto_path $tmp_autopath;cd $currentPath
+pgr_project open "C:/Users/kg5in/Documents/GitHub/forus/lattice/impl1/impl1.xcf"
+pgr_project close
+pgr_project open "C:/Users/kg5in/Documents/GitHub/forus/lattice/impl1/impl1.xcf"
+pgr_project close
+#Stop recording: 12/2/2026 17:39:56

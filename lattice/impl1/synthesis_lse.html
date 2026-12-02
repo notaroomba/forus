@@ -1,0 +1,317 @@
+<HTML>
+<HEAD><TITLE>Synthesis and Ngdbuild Report</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Syn"></A><B><U><big>Synthesis and Ngdbuild  Report</big></U></B>
+synthesis:  version Diamond (64-bit) 3.14.0.75.2
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+Wed Dec 02 17:26:29 2026
+
+
+Command Line:  synthesis -f Forus_impl1_lattice.synproj -gui -msgset C:/Users/kg5in/Documents/GitHub/forus/lattice/promote.xml 
+
+Synthesis options:
+The -a option is ECP5U.
+The -s option is 7.
+The -t option is CABGA256.
+The -d option is LFE5U-25F.
+Using package CABGA256.
+Using performance grade 7.
+                                                          
+
+##########################################################
+
+### Lattice Family : ECP5U
+
+### Device  : LFE5U-25F
+
+### Package : CABGA256
+
+### Speed   : 7
+
+##########################################################
+
+                                                          
+
+INFO - synthesis: User-Selected Strategy Settings
+Optimization goal = Timing
+Top-level module name = ddr3l.
+Target frequency = 200.000000 MHz.
+Maximum fanout = 1000.
+Timing path count = 3
+BRAM utilization = 100.000000 %
+DSP usage = true
+DSP utilization = 100.000000 %
+fsm_encoding_style = auto
+resolve_mixed_drivers = 0
+fix_gated_clocks = 1
+
+Mux style = Auto
+Use Carry Chain = true
+carry_chain_length = 0
+Loop Limit = 1950.
+Use IO Insertion = TRUE
+Use IO Reg = AUTO
+
+Resource Sharing = TRUE
+Propagate Constants = TRUE
+Remove Duplicate Registers = TRUE
+force_gsr = auto
+ROM style = auto
+RAM style = auto
+The -comp option is FALSE.
+The -syn option is FALSE.
+-p C:/Users/kg5in/Documents/GitHub/forus/lattice (searchpath added)
+-p C:/lscc/diamond/3.14/ispfpga/sa5p00/data (searchpath added)
+-p C:/Users/kg5in/Documents/GitHub/forus/lattice/impl1 (searchpath added)
+-p C:/Users/kg5in/Documents/GitHub/forus/lattice (searchpath added)
+Verilog design file = C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.v
+NGD file = Forus_impl1.ngd
+-sdc option: SDC file input not used.
+-lpf option: Output file option is ON.
+Hardtimer checking is enabled (default). The -dt option is not used.
+The -r option is OFF. [ Remove LOC Properties is OFF. ]
+Technology check ok...
+
+Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v. VERI-1482
+Compile design.
+Compile Design Begin
+Analyzing Verilog file c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v. VERI-1482
+Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v. VERI-1482
+Top module name (Verilog): ddr3l
+INFO - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(335): compiling module ddr3l. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(656): compiling module OR2. VERI-1018
+INFO - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(30): compiling module ddr3lmem_sync. VERI-1018
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(327): expression size 32 truncated to fit in target size 3. VERI-1209
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1677): compiling module TSHX2DQSA. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1690): compiling module ODDRX2DQSB. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1670): compiling module TSHX2DQA. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1684): compiling module ODDRX2DQA. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1595): compiling module DQSBUFM(DQS_LI_DEL_VAL=0). VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1639): compiling module IDDRX2DQA. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1580): compiling module DELAYG(DEL_MODE="DQS_ALIGNED_X2"). VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1608): compiling module DDRDLLA. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(761): compiling module VLO. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1534): compiling module CLKDIVF. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(1558): compiling module ECLKSYNCB. VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/ecp5u.v(55): compiling module BB. VERI-1018
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(364): net low0 does not have a driver. VDB-1002
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/sa5p00/data/sa5plib.ngl'...
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00/data/xo2clib.ngl'...
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/mg5g00/data/mg5glib.ngl'...
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/or5g00/data/orc5glib.ngl'...
+Loading device for application map from file 'sa5p25.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
+Package Status:                     Final          Version 1.44.
+Top-level module name = ddr3l.
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(541): Removing unused instance _6. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(685): Removing unused instance _7. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(688): Removing unused instance _8. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(691): Removing unused instance _9. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(694): Removing unused instance _10. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(697): Removing unused instance _11. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(700): Removing unused instance _12. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(703): Removing unused instance _13. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(706): Removing unused instance _14. VDB-5034
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(709): Removing unused instance . VDB-5034
+######## Missing driver on net low0. Patching with GND.
+INFO - synthesis: Extracted state machine for register '\Inst_mem_sync/count' with one-hot encoding
+original encoding -> new encoding (one-hot encoding)
+
+ 000 -> 00000001
+
+ 001 -> 00000010
+
+ 010 -> 00000100
+
+ 011 -> 00001000
+
+ 100 -> 00010000
+
+ 101 -> 00100000
+
+ 110 -> 01000000
+
+ 111 -> 10000000
+
+
+
+
+WARNING - synthesis: Skipping pad insertion on dqs_0 due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[7] due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[6] due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[5] due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[4] due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[3] due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[2] due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[1] due to black_box_pad_pin attribute.
+WARNING - synthesis: Skipping pad insertion on dq_0[0] due to black_box_pad_pin attribute.
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/flag_d_1__I_0 gate is stuck at One
+
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/flag_d_0__I_0 gate is stuck at One
+
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_5__I_0 gate is stuck at One
+
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_4__I_0 gate is stuck at One
+
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_3__I_0 gate is stuck at One
+
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_2__I_0 gate is stuck at One
+
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_1__I_0 gate is stuck at One
+
+WARNING - synthesis: c:/users/kg5in/documents/github/forus/lattice/ddr3l/ddr3l.v(308): Transparent Latch \Inst_mem_sync/ns_memsync_0__I_0 gate is stuck at One
+
+GSR instance connected to net n582.
+Applying 200.000000 MHz constraint to all clocks
+
+WARNING - synthesis: No user .sdc file.
+Results of NGD DRC are available in ddr3l_drc.log.
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/sa5p00/data/sa5plib.ngl'...
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00/data/xo2clib.ngl'...
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/mg5g00/data/mg5glib.ngl'...
+Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/or5g00/data/orc5glib.ngl'...
+All blocks are expanded and NGD expansion is successful.
+Writing NGD file Forus_impl1.ngd.
+
+################### Begin Area Report (ddr3l)######################
+Number of register bits => 19 of 24879 (0 % )
+BB => 9
+CLKDIVF => 1
+DDRDLLA => 1
+DELAYG => 8
+DQSBUFM => 1
+ECLKSYNCB => 1
+FD1P3AX => 5
+FD1P3AY => 1
+FD1S3AX => 4
+FD1S3AY => 1
+FD1S3IX => 7
+FD1S3JX => 1
+GSR => 1
+IB => 57
+IDDRX2DQA => 8
+LUT4 => 71
+OB => 52
+ODDRX2DQA => 8
+ODDRX2DQSB => 1
+OR2 => 1
+PFUMX => 6
+TSHX2DQA => 1
+TSHX2DQSA => 1
+################### End Area Report ##################
+
+################### Begin Clock Report ######################
+Clock Nets
+Number of Clocks: 7
+  Net : eclko, loads : 22
+  Net : sclk_c, loads : 21
+  Net : sync_clk_c, loads : 19
+  Net : dqsw270_0, loads : 9
+  Net : dqsr90_0, loads : 8
+  Net : dqsw0, loads : 2
+  Net : clkop_c, loads : 1
+Clock Enable Nets
+Number of Clock Enables: 3
+Top 3 highest fanout Clock Enables:
+  Net : Inst_mem_sync/sync_clk_c_enable_6, loads : 3
+  Net : Inst_mem_sync/sync_clk_c_enable_4, loads : 2
+  Net : Inst_mem_sync/sync_clk_c_enable_2, loads : 1
+Highest fanout non-clock nets
+Top 10 highest fanout non-clock nets:
+  Net : Inst_mem_sync/freeze, loads : 21
+  Net : Inst_mem_sync/reset, loads : 20
+  Net : Inst_mem_sync/pause_sync, loads : 19
+  Net : Inst_mem_sync/ready_c_0, loads : 18
+  Net : Inst_mem_sync/uddcntln, loads : 18
+  Net : Inst_mem_sync/ns_memsync_5_N_178_1, loads : 18
+  Net : Inst_mem_sync/ns_memsync_5__N_151, loads : 12
+  Net : Inst_mem_sync/stop, loads : 10
+  Net : Inst_mem_sync/cs_memsync_3, loads : 10
+  Net : Inst_mem_sync/flag_1, loads : 9
+################### End Clock Report ##################
+
+<A name="lse_trs"></A><B><U><big>Timing Report Summary</big></U></B>
+--------------
+--------------------------------------------------------------------------------
+Constraint                              |   Constraint|       Actual|Levels
+--------------------------------------------------------------------------------
+                                        |             |             |
+create_clock -period 5.000000 -name     |             |             |
+clk0 [get_nets sync_clk_c]              |  200.000 MHz|  112.816 MHz|     6 *
+                                        |             |             |
+--------------------------------------------------------------------------------
+
+
+1 constraints not met.
+
+
+Peak Memory Usage: 98.105  MB
+
+--------------------------------------------------------------
+Elapsed CPU time for LSE flow : 0.641  secs
+--------------------------------------------------------------
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

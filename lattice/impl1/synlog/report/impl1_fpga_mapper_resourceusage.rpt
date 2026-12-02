@@ -1,0 +1,31 @@
+Resource Usage Report
+Part: lfe5u_25f-7
+
+Register bits: 14 of 24288 (0%)
+PIC Latch:       0
+I/O cells:       220
+
+Details:
+BB:             18
+CLKDIVF:        1
+DDRDLLA:        1
+DELAYG:         16
+DQSBUFM:        2
+ECLKSYNCB:      1
+FD1P3BX:        1
+FD1P3DX:        5
+FD1S3BX:        1
+FD1S3DX:        7
+GSR:            1
+IB:             108
+IDDRX2DQA:      16
+OB:             94
+ODDRX2DQA:      16
+ODDRX2DQSB:     2
+OR2:            1
+ORCALUT4:       46
+PUR:            1
+TSHX2DQA:       2
+TSHX2DQSA:      2
+VHI:            2
+VLO:            2

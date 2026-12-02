@@ -1,0 +1,49 @@
+----------------------------------------------------------------------
+Report for cell ddr3l.verilog
+
+Register bits: 14 of 24288 (0%)
+PIC Latch:       0
+I/O cells:       220
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                                 BB       18       100.0
+                            CLKDIVF        1       100.0
+                            DDRDLLA        1       100.0
+                             DELAYG       16       100.0
+                            DQSBUFM        2       100.0
+                          ECLKSYNCB        1       100.0
+                            FD1P3BX        1       100.0
+                            FD1P3DX        5       100.0
+                            FD1S3BX        1       100.0
+                            FD1S3DX        7       100.0
+                                GSR        1       100.0
+                                 IB      108       100.0
+                          IDDRX2DQA       16       100.0
+                                 OB       94       100.0
+                          ODDRX2DQA       16       100.0
+                         ODDRX2DQSB        2       100.0
+                                OR2        1       100.0
+                           ORCALUT4       46       100.0
+                                PUR        1       100.0
+                           TSHX2DQA        2       100.0
+                          TSHX2DQSA        2       100.0
+                                VHI        2       100.0
+                                VLO        2       100.0
+SUB MODULES 
+                      ddr3lmem_sync        1       100.0
+                            
+                         TOTAL           347           
+----------------------------------------------------------------------
+Report for cell ddr3lmem_sync.netlist
+     Instance path:  Inst_mem_sync
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX        1       100.0
+                            FD1P3DX        5       100.0
+                            FD1S3BX        1       100.0
+                            FD1S3DX        7       100.0
+                           ORCALUT4       46       100.0
+                                VHI        1        50.0
+                                VLO        1        50.0
+                            
+                         TOTAL            62           

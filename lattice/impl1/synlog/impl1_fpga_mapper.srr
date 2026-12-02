@@ -1,0 +1,693 @@
+# Wed Dec  2 17:12:17 2026
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09L-2
+Install: C:\lscc\diamond\3.14\synpbase
+OS: Windows 10 or later
+Hostname: VIRTUALROOMBA
+
+Implementation : impl1
+Synopsys Lattice Technology Mapper, Version map202309lat, Build 191R, Built Sep 17 2024 10:38:50, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 194MB peak: 194MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 196MB peak: 209MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 196MB peak: 209MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 210MB peak: 210MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 212MB peak: 214MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:01s; Memory used current: 266MB peak: 266MB)
+
+@N: MT206 |Auto Constrain mode is enabled
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net reset has multiple drivers .
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 271MB peak: 271MB)
+
+
+Starting factoring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 274MB peak: 274MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 274MB peak: 274MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+NConnInternalConnection caching is on
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_109 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_110 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_111 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_112 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_113 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_114 has multiple drivers .
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 276MB peak: 276MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 277MB peak: 277MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 277MB peak: 277MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 277MB peak: 277MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 277MB peak: 277MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 281MB peak: 282MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:02s		    -1.10ns		  44 /        14
+   2		0h:00m:02s		    -1.10ns		  44 /        14
+   3		0h:00m:02s		    -1.07ns		  44 /        14
+   4		0h:00m:02s		    -1.07ns		  44 /        14
+   5		0h:00m:02s		    -1.07ns		  45 /        14
+
+   6		0h:00m:02s		    -1.07ns		  45 /        14
+   7		0h:00m:02s		    -1.07ns		  43 /        14
+   8		0h:00m:02s		    -1.07ns		  45 /        14
+   9		0h:00m:02s		    -1.07ns		  45 /        14
+
+
+  10		0h:00m:02s		    -1.07ns		  45 /        14
+  11		0h:00m:02s		    -1.07ns		  45 /        14
+  12		0h:00m:02s		    -1.07ns		  46 /        14
+  13		0h:00m:02s		    -1.07ns		  46 /        14
+  14		0h:00m:02s		    -1.07ns		  46 /        14
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 283MB peak: 283MB)
+
+@N: FX164 |The option to pack registers in the IOB has not been specified. Please set syn_useioff attribute.  
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_381 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_383 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_385 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_387 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_389 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_391 has multiple drivers .
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 285MB peak: 285MB)
+
+
+Starting CDBProcessSetClockGroups... (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 285MB peak: 285MB)
+
+
+Finished with CDBProcessSetClockGroups (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 285MB peak: 286MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 230MB peak: 286MB)
+
+Writing Analyst data base C:\Users\kg5in\Documents\GitHub\forus\lattice\impl1\synwork\impl1_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 286MB peak: 286MB)
+
+Writing EDIF Netlist and constraint files
+@N: FX1056 |Writing EDF file: C:\Users\kg5in\Documents\GitHub\forus\lattice\impl1\impl1.edi
+@N: BW106 |Synplicity Constraint File capacitance units using default value of 1pF 
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 295MB peak: 295MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 295MB peak: 296MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 294MB peak: 296MB)
+
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":983:14:983:28|Blackbox ECLKSYNCB is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":980:12:980:24|Blackbox CLKDIVF is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":972:12:972:23|Blackbox DDRDLLA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":969:11:969:23|Blackbox DELAYG is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":902:14:902:31|Blackbox IDDRX2DQA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":814:12:814:25|Blackbox DQSBUFM is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":790:14:790:31|Blackbox ODDRX2DQA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":742:13:742:27|Blackbox TSHX2DQA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":735:15:735:32|Blackbox ODDRX2DQSB is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":728:14:728:30|Blackbox TSHX2DQSA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT420 |Found inferred clock ddr3l|sync_clk with period 2.83ns. Please declare a user-defined clock on port sync_clk.
+
+
+##### START OF TIMING REPORT #####[
+# Timing report written on Wed Dec  2 17:12:21 2026
+#
+
+
+Top view:               ddr3l
+Requested Frequency:    353.8 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: -0.499
+
+                   Requested     Estimated     Requested     Estimated                Clock        Clock          
+Starting Clock     Frequency     Frequency     Period        Period        Slack      Type         Group          
+------------------------------------------------------------------------------------------------------------------
+ddr3l|sync_clk     353.8 MHz     300.8 MHz     2.826         3.325         -0.499     inferred     (multiple)     
+System             385.6 MHz     327.8 MHz     2.593         3.051         -0.458     system       system_clkgroup
+==================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                          |    rise  to  rise    |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+-----------------------------------------------------------------------------------------------------------------------
+Starting        Ending          |  constraint  slack   |  constraint  slack  |  constraint  slack  |  constraint  slack
+-----------------------------------------------------------------------------------------------------------------------
+System          System          |  2.593       -0.458  |  No paths    -      |  No paths    -      |  No paths    -    
+System          ddr3l|sync_clk  |  2.826       2.382   |  No paths    -      |  No paths    -      |  No paths    -    
+ddr3l|sync_clk  System          |  2.826       1.598   |  No paths    -      |  No paths    -      |  No paths    -    
+ddr3l|sync_clk  ddr3l|sync_clk  |  2.826       -0.499  |  No paths    -      |  No paths    -      |  No paths    -    
+=======================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: ddr3l|sync_clk
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                Starting                                                 Arrival           
+Instance                        Reference          Type        Pin     Net               Time        Slack 
+                                Clock                                                                      
+-----------------------------------------------------------------------------------------------------------
+Inst_mem_sync.cs_memsync[2]     ddr3l|sync_clk     FD1P3DX     Q       pause_sync        1.063       -0.499
+Inst_mem_sync.count[0]          ddr3l|sync_clk     FD1S3DX     Q       CO0               1.051       -0.487
+Inst_mem_sync.count[2]          ddr3l|sync_clk     FD1S3DX     Q       count[2]          1.051       -0.487
+Inst_mem_sync.cs_memsync[0]     ddr3l|sync_clk     FD1P3DX     Q       ready_c           1.051       -0.487
+Inst_mem_sync.cs_memsync[5]     ddr3l|sync_clk     FD1P3DX     Q       freeze            1.066       0.002 
+Inst_mem_sync.cs_memsync[3]     ddr3l|sync_clk     FD1P3DX     Q       cs_memsync[3]     1.048       0.020 
+Inst_mem_sync.cs_memsync[4]     ddr3l|sync_clk     FD1P3DX     Q       stop              1.051       0.065 
+Inst_mem_sync.flag[0]           ddr3l|sync_clk     FD1S3DX     Q       flag[0]           1.048       0.068 
+Inst_mem_sync.cs_memsync[1]     ddr3l|sync_clk     FD1P3BX     Q       uddcntln          1.039       0.077 
+Inst_mem_sync.lock_d2           ddr3l|sync_clk     FD1S3DX     Q       lock_d2           0.985       0.083 
+===========================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                Starting                                                 Required           
+Instance                        Reference          Type        Pin     Net               Time         Slack 
+                                Clock                                                                       
+------------------------------------------------------------------------------------------------------------
+Inst_mem_sync.flag[0]           ddr3l|sync_clk     FD1S3DX     D       flag_ns[0]        2.772        -0.499
+Inst_mem_sync.count[0]          ddr3l|sync_clk     FD1S3DX     D       N_28_i            2.772        0.002 
+Inst_mem_sync.count[1]          ddr3l|sync_clk     FD1S3DX     D       N_26_i            2.772        0.002 
+Inst_mem_sync.count[2]          ddr3l|sync_clk     FD1S3DX     D       N_24_i            2.772        0.002 
+Inst_mem_sync.flag[1]           ddr3l|sync_clk     FD1S3DX     D       N_55_i            2.772        0.005 
+Inst_mem_sync.cs_memsync[5]     ddr3l|sync_clk     FD1P3DX     D       ns_memsync[5]     2.772        0.065 
+Inst_mem_sync.cs_memsync[2]     ddr3l|sync_clk     FD1P3DX     D       ns_memsync[2]     2.772        0.119 
+Inst_mem_sync.cs_memsync[0]     ddr3l|sync_clk     FD1P3DX     SP      N_7               2.633        0.193 
+Inst_mem_sync.cs_memsync[1]     ddr3l|sync_clk     FD1P3BX     SP      N_7               2.633        0.193 
+Inst_mem_sync.cs_memsync[2]     ddr3l|sync_clk     FD1P3DX     SP      N_7               2.633        0.193 
+============================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      2.826
+    - Setup time:                            0.054
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         2.772
+
+    - Propagation time:                      3.271
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -0.499
+
+    Number of logic level(s):                4
+    Starting point:                          Inst_mem_sync.cs_memsync[2] / Q
+    Ending point:                            Inst_mem_sync.flag[0] / D
+    The start point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+    The end   point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+
+Instance / Net                                         Pin      Pin               Arrival     No. of    
+Name                                      Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------
+Inst_mem_sync.cs_memsync[2]               FD1P3DX      Q        Out     1.063     1.063 r     -         
+pause_sync                                Net          -        -       -         -           13        
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     C        In      0.000     1.063 r     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     Z        Out     0.606     1.669 f     -         
+flag_ns_0_0_N_2L1_N_2L1                   Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     C        In      0.000     1.669 f     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     Z        Out     0.606     2.275 f     -         
+flag_ns_0_0_N_2L1                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     A        In      0.000     2.275 f     -         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     Z        Out     0.606     2.881 f     -         
+flag_ns_0_0_N_4L5                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     C        In      0.000     2.881 f     -         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     Z        Out     0.390     3.271 r     -         
+flag_ns[0]                                Net          -        -       -         -           1         
+Inst_mem_sync.flag[0]                     FD1S3DX      D        In      0.000     3.271 r     -         
+========================================================================================================
+
+
+Path information for path number 2: 
+      Requested Period:                      2.826
+    - Setup time:                            0.054
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         2.772
+
+    - Propagation time:                      3.259
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -0.487
+
+    Number of logic level(s):                4
+    Starting point:                          Inst_mem_sync.count[0] / Q
+    Ending point:                            Inst_mem_sync.flag[0] / D
+    The start point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+    The end   point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+
+Instance / Net                                         Pin      Pin               Arrival     No. of    
+Name                                      Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------
+Inst_mem_sync.count[0]                    FD1S3DX      Q        Out     1.051     1.051 r     -         
+CO0                                       Net          -        -       -         -           11        
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     A        In      0.000     1.051 r     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     Z        Out     0.606     1.657 r     -         
+flag_ns_0_0_N_2L1_N_2L1                   Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     C        In      0.000     1.657 r     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     Z        Out     0.606     2.263 r     -         
+flag_ns_0_0_N_2L1                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     A        In      0.000     2.263 r     -         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     Z        Out     0.606     2.869 r     -         
+flag_ns_0_0_N_4L5                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     C        In      0.000     2.869 r     -         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     Z        Out     0.390     3.259 f     -         
+flag_ns[0]                                Net          -        -       -         -           1         
+Inst_mem_sync.flag[0]                     FD1S3DX      D        In      0.000     3.259 f     -         
+========================================================================================================
+
+
+Path information for path number 3: 
+      Requested Period:                      2.826
+    - Setup time:                            0.054
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         2.772
+
+    - Propagation time:                      3.259
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -0.487
+
+    Number of logic level(s):                4
+    Starting point:                          Inst_mem_sync.count[2] / Q
+    Ending point:                            Inst_mem_sync.flag[0] / D
+    The start point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+    The end   point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+
+Instance / Net                                         Pin      Pin               Arrival     No. of    
+Name                                      Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------
+Inst_mem_sync.count[2]                    FD1S3DX      Q        Out     1.051     1.051 r     -         
+count[2]                                  Net          -        -       -         -           11        
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     B        In      0.000     1.051 r     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     Z        Out     0.606     1.657 f     -         
+flag_ns_0_0_N_2L1_N_2L1                   Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     C        In      0.000     1.657 f     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     Z        Out     0.606     2.263 f     -         
+flag_ns_0_0_N_2L1                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     A        In      0.000     2.263 f     -         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     Z        Out     0.606     2.869 f     -         
+flag_ns_0_0_N_4L5                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     C        In      0.000     2.869 f     -         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     Z        Out     0.390     3.259 r     -         
+flag_ns[0]                                Net          -        -       -         -           1         
+Inst_mem_sync.flag[0]                     FD1S3DX      D        In      0.000     3.259 r     -         
+========================================================================================================
+
+
+Path information for path number 4: 
+      Requested Period:                      2.826
+    - Setup time:                            0.054
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         2.772
+
+    - Propagation time:                      3.259
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -0.487
+
+    Number of logic level(s):                4
+    Starting point:                          Inst_mem_sync.cs_memsync[0] / Q
+    Ending point:                            Inst_mem_sync.flag[0] / D
+    The start point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+    The end   point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+
+Instance / Net                                         Pin      Pin               Arrival     No. of    
+Name                                      Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------
+Inst_mem_sync.cs_memsync[0]               FD1P3DX      Q        Out     1.051     1.051 r     -         
+ready_c                                   Net          -        -       -         -           11        
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     D        In      0.000     1.051 r     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1_N_2L1     ORCALUT4     Z        Out     0.606     1.657 r     -         
+flag_ns_0_0_N_2L1_N_2L1                   Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     C        In      0.000     1.657 r     -         
+Inst_mem_sync.flag_ns_0_0_N_2L1           ORCALUT4     Z        Out     0.606     2.263 r     -         
+flag_ns_0_0_N_2L1                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     A        In      0.000     2.263 r     -         
+Inst_mem_sync.flag_ns_0_0_N_4L5           ORCALUT4     Z        Out     0.606     2.869 r     -         
+flag_ns_0_0_N_4L5                         Net          -        -       -         -           1         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     C        In      0.000     2.869 r     -         
+Inst_mem_sync.flag_ns_0_0[0]              ORCALUT4     Z        Out     0.390     3.259 f     -         
+flag_ns[0]                                Net          -        -       -         -           1         
+Inst_mem_sync.flag[0]                     FD1S3DX      D        In      0.000     3.259 f     -         
+========================================================================================================
+
+
+Path information for path number 5: 
+      Requested Period:                      2.826
+    - Setup time:                            0.054
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         2.772
+
+    - Propagation time:                      2.770
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 0.002
+
+    Number of logic level(s):                3
+    Starting point:                          Inst_mem_sync.cs_memsync[5] / Q
+    Ending point:                            Inst_mem_sync.count[0] / D
+    The start point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+    The end   point is clocked by            ddr3l|sync_clk [rising] (rise=0.000 fall=1.413 period=2.826) on pin CK
+
+Instance / Net                                      Pin      Pin               Arrival     No. of    
+Name                                   Type         Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------
+Inst_mem_sync.cs_memsync[5]            FD1P3DX      Q        Out     1.066     1.066 r     -         
+freeze                                 Net          -        -       -         -           14        
+Inst_mem_sync.count_3_i_a3_0_N_2L1     ORCALUT4     C        In      0.000     1.066 r     -         
+Inst_mem_sync.count_3_i_a3_0_N_2L1     ORCALUT4     Z        Out     0.606     1.672 f     -         
+count_3_i_a3_0_N_2L1                   Net          -        -       -         -           1         
+Inst_mem_sync.count_3_i_a3_0[2]        ORCALUT4     A        In      0.000     1.672 f     -         
+Inst_mem_sync.count_3_i_a3_0[2]        ORCALUT4     Z        Out     0.708     2.380 f     -         
+N_79                                   Net          -        -       -         -           3         
+Inst_mem_sync.count_RNO[0]             ORCALUT4     B        In      0.000     2.380 f     -         
+Inst_mem_sync.count_RNO[0]             ORCALUT4     Z        Out     0.390     2.770 r     -         
+N_28_i                                 Net          -        -       -         -           1         
+Inst_mem_sync.count[0]                 FD1S3DX      D        In      0.000     2.770 r     -         
+=====================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: System
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                       Starting                                         Arrival           
+Instance               Reference     Type           Pin     Net         Time        Slack 
+                       Clock                                                              
+------------------------------------------------------------------------------------------
+Inst10_ODDRX2DQSB0     System        ODDRX2DQSB     Q       dqsout0     0.000       -0.458
+Inst10_ODDRX2DQSB1     System        ODDRX2DQSB     Q       dqsout1     0.000       -0.458
+Inst_ODDRX2DQA_0_0     System        ODDRX2DQA      Q       dqo0        0.000       -0.458
+Inst_ODDRX2DQA_0_1     System        ODDRX2DQA      Q       dqo1        0.000       -0.458
+Inst_ODDRX2DQA_0_2     System        ODDRX2DQA      Q       dqo2        0.000       -0.458
+Inst_ODDRX2DQA_0_3     System        ODDRX2DQA      Q       dqo3        0.000       -0.458
+Inst_ODDRX2DQA_0_4     System        ODDRX2DQA      Q       dqo4        0.000       -0.458
+Inst_ODDRX2DQA_0_5     System        ODDRX2DQA      Q       dqo5        0.000       -0.458
+Inst_ODDRX2DQA_0_6     System        ODDRX2DQA      Q       dqo6        0.000       -0.458
+Inst_ODDRX2DQA_0_7     System        ODDRX2DQA      Q       dqo7        0.000       -0.458
+==========================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                  Starting                                        Required           
+Instance          Reference     Type       Pin     Net            Time         Slack 
+                  Clock                                                              
+-------------------------------------------------------------------------------------
+Inst7_DELAYG0     System        DELAYG     A       buf_dq_0i0     2.593        -0.458
+Inst7_DELAYG1     System        DELAYG     A       buf_dq_0i1     2.593        -0.458
+Inst7_DELAYG2     System        DELAYG     A       buf_dq_0i2     2.593        -0.458
+Inst7_DELAYG3     System        DELAYG     A       buf_dq_0i3     2.593        -0.458
+Inst7_DELAYG4     System        DELAYG     A       buf_dq_0i4     2.593        -0.458
+Inst7_DELAYG5     System        DELAYG     A       buf_dq_0i5     2.593        -0.458
+Inst7_DELAYG6     System        DELAYG     A       buf_dq_0i6     2.593        -0.458
+Inst7_DELAYG7     System        DELAYG     A       buf_dq_0i7     2.593        -0.458
+Inst7_DELAYG8     System        DELAYG     A       buf_dq_1i0     2.593        -0.458
+Inst7_DELAYG9     System        DELAYG     A       buf_dq_1i1     2.593        -0.458
+=====================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      2.593
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    + Estimated clock delay at ending point: 0.000
+    = Required time:                         2.593
+
+    - Propagation time:                      3.051
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 -0.458
+
+    Number of logic level(s):                1
+    Starting point:                          Inst10_ODDRX2DQSB0 / Q
+    Ending point:                            Inst8_DQSBUFM0 / DQSI
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            System [rising]
+
+Instance / Net                        Pin      Pin               Arrival     No. of    
+Name                   Type           Name     Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------
+Inst10_ODDRX2DQSB0     ODDRX2DQSB     Q        Out     0.000     0.000 r     -         
+dqsout0                Net            -        -       -         -           1         
+Inst1_BB               BB             I        In      0.000     0.000 r     -         
+Inst1_BB               BB             O        Out     3.051     3.051 r     -         
+buf_dqs_0i             Net            -        -       -         -           1         
+Inst8_DQSBUFM0         DQSBUFM        DQSI     In      0.000     3.051 r     -         
+=======================================================================================
+
+
+Path information for path number 2: 
+      Requested Period:                      2.593
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    + Estimated clock delay at ending point: 0.000
+    = Required time:                         2.593
+
+    - Propagation time:                      3.051
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 -0.458
+
+    Number of logic level(s):                1
+    Starting point:                          Inst10_ODDRX2DQSB1 / Q
+    Ending point:                            Inst8_DQSBUFM1 / DQSI
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            System [rising]
+
+Instance / Net                        Pin      Pin               Arrival     No. of    
+Name                   Type           Name     Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------
+Inst10_ODDRX2DQSB1     ODDRX2DQSB     Q        Out     0.000     0.000 r     -         
+dqsout1                Net            -        -       -         -           1         
+Inst3_BB               BB             I        In      0.000     0.000 r     -         
+Inst3_BB               BB             O        Out     3.051     3.051 r     -         
+buf_dqs_1i             Net            -        -       -         -           1         
+Inst8_DQSBUFM1         DQSBUFM        DQSI     In      0.000     3.051 r     -         
+=======================================================================================
+
+
+Path information for path number 3: 
+      Requested Period:                      2.593
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    + Estimated clock delay at ending point: 0.000
+    = Required time:                         2.593
+
+    - Propagation time:                      3.051
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 -0.458
+
+    Number of logic level(s):                1
+    Starting point:                          Inst_ODDRX2DQA_0_0 / Q
+    Ending point:                            Inst7_DELAYG0 / A
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            System [rising]
+
+Instance / Net                       Pin      Pin               Arrival     No. of    
+Name                   Type          Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------
+Inst_ODDRX2DQA_0_0     ODDRX2DQA     Q        Out     0.000     0.000 r     -         
+dqo0                   Net           -        -       -         -           1         
+Inst2_BB0              BB            I        In      0.000     0.000 r     -         
+Inst2_BB0              BB            O        Out     3.051     3.051 r     -         
+buf_dq_0i0             Net           -        -       -         -           1         
+Inst7_DELAYG0          DELAYG        A        In      0.000     3.051 r     -         
+======================================================================================
+
+
+Path information for path number 4: 
+      Requested Period:                      2.593
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    + Estimated clock delay at ending point: 0.000
+    = Required time:                         2.593
+
+    - Propagation time:                      3.051
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 -0.458
+
+    Number of logic level(s):                1
+    Starting point:                          Inst_ODDRX2DQA_0_1 / Q
+    Ending point:                            Inst7_DELAYG1 / A
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            System [rising]
+
+Instance / Net                       Pin      Pin               Arrival     No. of    
+Name                   Type          Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------
+Inst_ODDRX2DQA_0_1     ODDRX2DQA     Q        Out     0.000     0.000 r     -         
+dqo1                   Net           -        -       -         -           1         
+Inst2_BB1              BB            I        In      0.000     0.000 r     -         
+Inst2_BB1              BB            O        Out     3.051     3.051 r     -         
+buf_dq_0i1             Net           -        -       -         -           1         
+Inst7_DELAYG1          DELAYG        A        In      0.000     3.051 r     -         
+======================================================================================
+
+
+Path information for path number 5: 
+      Requested Period:                      2.593
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    + Estimated clock delay at ending point: 0.000
+    = Required time:                         2.593
+
+    - Propagation time:                      3.051
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 -0.458
+
+    Number of logic level(s):                1
+    Starting point:                          Inst_ODDRX2DQA_0_2 / Q
+    Ending point:                            Inst7_DELAYG2 / A
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            System [rising]
+
+Instance / Net                       Pin      Pin               Arrival     No. of    
+Name                   Type          Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------
+Inst_ODDRX2DQA_0_2     ODDRX2DQA     Q        Out     0.000     0.000 r     -         
+dqo2                   Net           -        -       -         -           1         
+Inst2_BB2              BB            I        In      0.000     0.000 r     -         
+Inst2_BB2              BB            O        Out     3.051     3.051 r     -         
+buf_dq_0i2             Net           -        -       -         -           1         
+Inst7_DELAYG2          DELAYG        A        In      0.000     3.051 r     -         
+======================================================================================
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 295MB peak: 296MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 295MB peak: 296MB)
+
+---------------------------------------
+Resource Usage Report
+Part: lfe5u_25f-7
+
+Register bits: 14 of 24288 (0%)
+PIC Latch:       0
+I/O cells:       220
+
+
+Details:
+BB:             18
+CLKDIVF:        1
+DDRDLLA:        1
+DELAYG:         16
+DQSBUFM:        2
+ECLKSYNCB:      1
+FD1P3BX:        1
+FD1P3DX:        5
+FD1S3BX:        1
+FD1S3DX:        7
+GSR:            1
+IB:             108
+IDDRX2DQA:      16
+OB:             94
+ODDRX2DQA:      16
+ODDRX2DQSB:     2
+OR2:            1
+ORCALUT4:       46
+PUR:            1
+TSHX2DQA:       2
+TSHX2DQSA:      2
+VHI:            2
+VLO:            2
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:04s; Memory used current: 155MB peak: 296MB)
+
+Process took 0h:00m:03s realtime, 0h:00m:04s cputime
+# Wed Dec  2 17:12:21 2026
+
+###########################################################]

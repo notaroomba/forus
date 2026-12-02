@@ -1,0 +1,236 @@
+
+Lattice Place and Route Report for Design "Forus_impl1_map.ncd"
+Wed Dec 02 17:26:31 2026
+
+PAR: Place And Route Diamond (64-bit) 3.14.0.75.2.
+Command Line: par -w -l 5 -i 6 -t 1 -c 0 -e 0 -gui -msgset C:/Users/kg5in/Documents/GitHub/forus/lattice/promote.xml -exp parUseNBR=1:parCDP=auto:parCDR=1:parPathBased=OFF:parASE=1:par_low_skew_clock_net=0 Forus_impl1_map.ncd Forus_impl1.dir\5_1.dir/5_1.ncd Forus_impl1.prf
+Preference file: Forus_impl1.prf.
+Placement level-cost: 5-1.
+Routing Iterations: 6
+
+Loading design for application par from file Forus_impl1_map.ncd.
+Design name: ddr3l
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LFE5U-25F
+Package:     CABGA256
+Performance: 7
+Loading device for application par from file 'sa5p25.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 55.1.
+License checked out.
+
+
+Ignore Preference Error(s):  True
+Device utilization summary:
+
+   PIO (prelim)     119/197          60% used
+                    119/197          60% bonded
+   IOLOGIC            9/199           4% used
+
+   SLICE             49/12144        <1% used
+
+   GSR                1/1           100% used
+   DQS                1/8            12% used
+   CLKDIV             1/4            25% used
+   DDRDLL             1/4            25% used
+   ECLKSYNC           1/10           10% used
+
+
+Number of Signals: 239
+Number of Connections: 536
+
+Pin Constraint Summary:
+   0 out of 118 pins locked (0% locked).
+
+.............................................................
+INFO: pin M3/PL32D in DQS group 'LDQS32' is reserved for VCCIO.
+INFO: pin K5/PL29B in DQS group 'LDQS32' is reserved for VCCIO.
+The following 2 signals are selected to use the primary clock routing resources:
+    sclk_c (driver: Inst4_CLKDIVF, clk/ce/sr load #: 10/0/0)
+    sync_clk_c (driver: sync_clk, clk/ce/sr load #: 15/0/0)
+
+
+Signal sync_reset_c is selected as Global Set/Reset.
+.
+Starting Placer Phase 0.
+............
+Finished Placer Phase 0.  REAL time: 2 secs 
+
+Starting Placer Phase 1.
+....................
+Placer score = 246650.
+Finished Placer Phase 1.  REAL time: 11 secs 
+
+Starting Placer Phase 2.
+.
+Placer score =  245164
+Finished Placer Phase 2.  REAL time: 11 secs 
+
+2 VCCIO pins are inserted by PAR, final IO usage :
+
+   PIO              121/199          60% used
+                    121/197          61% bonded
+
+
+------------------ Clock Report ------------------
+
+Global Clock Resources:
+  CLK_PIN    : 1 out of 12 (8%)
+  GR_PCLK    : 0 out of 12 (0%)
+  PLL        : 0 out of 2 (0%)
+  DCS        : 0 out of 2 (0%)
+  DCC        : 0 out of 60 (0%)
+  CLKDIV     : 1 out of 4 (25%)
+
+Quadrant TL Clocks:
+
+  PRIMARY  : 0 out of 16 (0%)
+
+Quadrant TR Clocks:
+
+  PRIMARY  : 0 out of 16 (0%)
+
+Quadrant BL Clocks:
+  PRIMARY "sclk_c" from comp "Inst4_CLKDIVF" on CLKDIV site "CLKDIV_L0", CLK/CE/SR load = 10
+  PRIMARY "sync_clk_c" from comp "sync_clk" on CLK_PIN site "A7 (PT29A)", CLK/CE/SR load = 15
+
+  PRIMARY  : 2 out of 16 (12%)
+
+Quadrant BR Clocks:
+
+  PRIMARY  : 0 out of 16 (0%)
+
+Edge Clocks:
+
+  ECLK "eclko": BANK6_ECLK0
+    - From CLK_PIN "K1", driver "clkop".
+
+--------------- End of Clock Report ---------------
+
+
++
+DQSDLL Usage Summary:
+   Number of DQSDLL used: 1.
+   DQSDLL used: Bottom.
+
+I/O Usage Summary (final):
+   122 out of 197 (61.9%) PIO sites used.
+   122 out of 197 (61.9%) bonded PIO sites used.
+   Number of PIO comps: 120; differential: 1.
+   Number of Vref pins used: 1.
+
+I/O Bank Usage Summary:
++----------+----------------+------------+--------------+------------+
+| I/O Bank | Usage          | Bank Vccio | Bank Vref1   | Bank Vref2 |
++----------+----------------+------------+--------------+------------+
+| 0        | 24 / 24 (100%) | 2.5V       | -            | -          |
+| 1        | 12 / 32 ( 37%) | 2.5V       | -            | -          |
+| 2        | 1 / 32 (  3%)  | 2.5V       | -            | -          |
+| 3        | 27 / 32 ( 84%) | 2.5V       | -            | -          |
+| 6        | 13 / 32 ( 40%) | 1.35V      | 0.675V@VREF1 | -          |
+| 7        | 32 / 32 (100%) | 2.5V       | -            | -          |
+| 8        | 13 / 13 (100%) | 2.5V       | -            | -          |
++----------+----------------+------------+--------------+------------+
+
+Total placer CPU time: 11 secs 
+
+Dumping design to file Forus_impl1.dir\5_1.dir/5_1.ncd.
+
+
+-----------------------------------------------------------------
+INFO - par: ASE feature is off due to non timing-driven settings.  
+-----------------------------------------------------------------
+
+0 connections routed; 536 unrouted.
+Starting router resource preassignment
+
+Completed router resource preassignment. Real time: 14 secs 
+
+Start NBR router at 17:26:45 12/02/26
+
+*****************************************************************
+Info: NBR allows conflicts(one node used by more than one signal)
+      in the earlier iterations. In each iteration, it tries to  
+      solve the conflicts while keeping the critical connections 
+      routed as short as possible. The routing process is said to
+      be completed when no conflicts exist and all connections   
+      are routed.                                                
+Note: NBR uses a different method to calculate timing slacks. The
+      worst slack and total negative slack may not be the same as
+      that in TRCE report. You should always run TRCE to verify  
+      your design.                                               
+*****************************************************************
+
+Start NBR special constraint process at 17:26:45 12/02/26
+
+Start NBR section for initial routing at 17:26:45 12/02/26
+Level 4, iteration 1
+21(0.00%) conflicts; 0(0.00%) untouched conn; 0 (nbr) score; real time: 17 secs 
+
+Info: Initial congestion level at 75% usage is 0
+Info: Initial congestion area  at 75% usage is 0 (0.00%)
+
+Start NBR section for normal routing at 17:26:48 12/02/26
+Level 4, iteration 1
+8(0.00%) conflicts; 0(0.00%) untouched conn; 0 (nbr) score; real time: 17 secs 
+Level 4, iteration 2
+3(0.00%) conflicts; 0(0.00%) untouched conn; 0 (nbr) score; real time: 17 secs 
+Level 4, iteration 3
+0(0.00%) conflict; 0(0.00%) untouched conn; 0 (nbr) score; real time: 17 secs 
+
+Start NBR section for re-routing at 17:26:48 12/02/26
+Level 4, iteration 1
+0(0.00%) conflict; 0(0.00%) untouched conn; 0 (nbr) score; real time: 17 secs 
+
+Start NBR section for post-routing at 17:26:48 12/02/26
+
+End NBR router with 0 unrouted connection
+
+NBR Summary
+-----------
+  Number of unrouted connections : 0 (0.00%)
+  Number of connections with timing violations : 0 (0.00%)
+  Estimated worst slack<setup> : <n/a>
+  Timing score<setup> : 0
+-----------
+Notes: The timing info is calculated for SETUP only and all PAR_ADJs are ignored.
+
+
+
+Total CPU time 17 secs 
+Total REAL time: 17 secs 
+Completely routed.
+End of route.  536 routed (100.00%); 0 unrouted.
+
+WARNING - par: Clock compensation cannot be calculated for signal eclko because it is not constrained. Please add a frequency preference to it.
+Hold time timing score: 2609, hold timing errors: 9
+
+Timing score: 5014 
+
+Dumping design to file Forus_impl1.dir\5_1.dir/5_1.ncd.
+
+
+All signals are completely routed.
+
+
+PAR_SUMMARY::Run status = Completed
+PAR_SUMMARY::Number of unrouted conns = 0
+PAR_SUMMARY::Worst  slack<setup/<ns>> = <n/a>
+PAR_SUMMARY::Timing score<setup/<ns>> = <n/a>
+PAR_SUMMARY::Worst  slack<hold /<ns>> = <n/a>
+PAR_SUMMARY::Timing score<hold /<ns>> = <n/a>
+PAR_SUMMARY::Number of errors = 0
+
+Total CPU  time to completion: 17 secs 
+Total REAL time to completion: 18 secs 
+
+par done!
+
+Note: user must run 'Trace' for timing closure signoff.
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.

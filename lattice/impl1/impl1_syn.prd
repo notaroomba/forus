@@ -1,0 +1,13 @@
+#--  Synopsys, Inc.
+#--  Version V-2023.09L-2
+#--  Project file C:\Users\kg5in\Documents\GitHub\forus\lattice\impl1\impl1_syn.prd
+#--  Written on Wed Dec  2 17:14:30 2026
+
+#
+### Watch Implementation type ###
+#
+watch_impl -all
+#
+### Watch Implementation properties ###
+#
+watch_prop -clear

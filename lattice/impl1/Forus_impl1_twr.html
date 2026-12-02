@@ -1,0 +1,2205 @@
+<HTML>
+<HEAD><TITLE>Lattice TRACE Report</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Par_Twr"></A><B><U><big>Place & Route TRACE Report</big></U></B>
+
+Loading design for application trce from file forus_impl1.ncd.
+Design name: ddr3l
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LFE5U-25F
+Package:     CABGA256
+Performance: 7
+Loading device for application trce from file 'sa5p25.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 55.1.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+<A name="Par_Twr_setup"></A><B><U><big>Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.14.0.75.2</big></U></B>
+Wed Dec 02 17:26:50 2026
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+<A name="ptwr_set_ri"></A><B><U><big>Report Information</big></U></B>
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 7 -sphld m -o Forus_impl1.twr -gui -msgset C:/Users/kg5in/Documents/GitHub/forus/lattice/promote.xml Forus_impl1.ncd Forus_impl1.prf 
+Design file:     forus_impl1.ncd
+Preference file: forus_impl1.prf
+Device,speed:    LFE5U-25F,7
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+<A name="ptwr_set_ps"></A><B><U><big>Preference Summary</big></U></B>
+
+<FONT COLOR=red><LI><A href='#par_twr_pref_0_0' Target='right'><FONT COLOR=red>FREQUENCY NET "sync_clk_c" 460.193000 MHz (472 errors)</FONT></A></LI>
+</FONT>            531 items scored, 472 timing errors detected.
+Warning: 176.554MHz is the maximum frequency for this preference.
+
+<FONT COLOR=red><LI><A href='#par_twr_pref_0_1' Target='right'><FONT COLOR=red>Timing Rule Check(9 errors)</FONT></A></LI>
+</FONT>            9 items scored, 9 timing errors detected.
+
+Report Type:     based on TRACE automatically generated preferences
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+WARNING - trce: Clock compensation cannot be calculated for signal eclko because it is not constrained. Please add a frequency preference to it.
+
+
+================================================================================
+<A name="par_twr_pref_0_0"></A>Preference: FREQUENCY NET "sync_clk_c" 460.193000 MHz ;
+            531 items scored, 472 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Error: The following path exceeds requirements by 3.491ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i5  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i1  (to sync_clk_c +)
+
+   Delay:               5.781ns  (22.2% logic, 77.8% route), 5 logic levels.
+
+ Constraint Details:
+
+      5.781ns physical path delay Inst_mem_sync/SLICE_13 to Inst_mem_sync/SLICE_12 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.491ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_13 to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R39C11A.CLK to     R39C11A.Q0 Inst_mem_sync/SLICE_13 (from sync_clk_c)
+ROUTE        11     1.331     R39C11A.Q0 to     R40C11C.A0 stop
+CTOF_DEL    ---     0.206     R40C11C.A0 to     R40C11C.F0 Inst_mem_sync/SLICE_39
+ROUTE         3     0.847     R40C11C.F0 to     R41C11C.B1 Inst_mem_sync/n4_adj_204
+CTOF_DEL    ---     0.206     R41C11C.B1 to     R41C11C.F1 Inst_mem_sync/SLICE_25
+ROUTE         8     0.660     R41C11C.F1 to     R41C11A.B1 Inst_mem_sync/n367
+CTOF_DEL    ---     0.206     R41C11A.B1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.691     R41C11A.F1 to     R41C12D.B0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R41C12D.B0 to     R41C12D.F0 Inst_mem_sync/SLICE_30
+ROUTE         2     0.971     R41C12D.F0 to     R42C11B.CE Inst_mem_sync/sync_clk_c_enable_4 (to sync_clk_c)
+                  --------
+                    5.781   (22.2% logic, 77.8% route), 5 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R39C11A.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.477ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i2  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i1  (to sync_clk_c +)
+
+   Delay:               5.767ns  (25.8% logic, 74.2% route), 6 logic levels.
+
+ Constraint Details:
+
+      5.767ns physical path delay Inst_mem_sync/SLICE_14 to Inst_mem_sync/SLICE_12 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.477ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_14 to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R40C11D.CLK to     R40C11D.Q0 Inst_mem_sync/SLICE_14 (from sync_clk_c)
+ROUTE        19     1.257     R40C11D.Q0 to     R41C10B.D0 uddcntln
+CTOF_DEL    ---     0.206     R41C10B.D0 to     R41C10B.F0 Inst_mem_sync/SLICE_20
+ROUTE         1     0.168     R41C10B.F0 to     R41C10B.D1 Inst_mem_sync/n1136
+CTOF_DEL    ---     0.206     R41C10B.D1 to     R41C10B.F1 Inst_mem_sync/SLICE_20
+ROUTE         1     0.484     R41C10B.F1 to     R41C10A.B1 Inst_mem_sync/n1473
+CTOF_DEL    ---     0.206     R41C10A.B1 to     R41C10A.F1 Inst_mem_sync/SLICE_23
+ROUTE         2     0.709     R41C10A.F1 to     R41C11A.A1 Inst_mem_sync/n5
+CTOF_DEL    ---     0.206     R41C11A.A1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.691     R41C11A.F1 to     R41C12D.B0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R41C12D.B0 to     R41C12D.F0 Inst_mem_sync/SLICE_30
+ROUTE         2     0.971     R41C12D.F0 to     R42C11B.CE Inst_mem_sync/sync_clk_c_enable_4 (to sync_clk_c)
+                  --------
+                    5.767   (25.8% logic, 74.2% route), 6 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R40C11D.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.434ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i4  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i1  (to sync_clk_c +)
+
+   Delay:               5.724ns  (22.4% logic, 77.6% route), 5 logic levels.
+
+ Constraint Details:
+
+      5.724ns physical path delay Inst_mem_sync/SLICE_0 to Inst_mem_sync/SLICE_12 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.434ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_0 to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R39C11B.CLK to     R39C11B.Q0 Inst_mem_sync/SLICE_0 (from sync_clk_c)
+ROUTE        10     1.172     R39C11B.Q0 to     R41C10A.A0 Inst_mem_sync/cs_memsync_3
+CTOF_DEL    ---     0.206     R41C10A.A0 to     R41C10A.F0 Inst_mem_sync/SLICE_23
+ROUTE         2     0.900     R41C10A.F0 to     R41C10A.A1 Inst_mem_sync/n1332
+CTOF_DEL    ---     0.206     R41C10A.A1 to     R41C10A.F1 Inst_mem_sync/SLICE_23
+ROUTE         2     0.709     R41C10A.F1 to     R41C11A.A1 Inst_mem_sync/n5
+CTOF_DEL    ---     0.206     R41C11A.A1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.691     R41C11A.F1 to     R41C12D.B0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R41C12D.B0 to     R41C12D.F0 Inst_mem_sync/SLICE_30
+ROUTE         2     0.971     R41C12D.F0 to     R42C11B.CE Inst_mem_sync/sync_clk_c_enable_4 (to sync_clk_c)
+                  --------
+                    5.724   (22.4% logic, 77.6% route), 5 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R39C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.375ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/lock_d2_192  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i1  (to sync_clk_c +)
+
+   Delay:               5.665ns  (26.2% logic, 73.8% route), 6 logic levels.
+
+ Constraint Details:
+
+      5.665ns physical path delay Inst_mem_sync/SLICE_2 to Inst_mem_sync/SLICE_12 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.375ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_2 to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.454    R48C12A.CLK to     R48C12A.Q1 Inst_mem_sync/SLICE_2 (from sync_clk_c)
+ROUTE         6     1.158     R48C12A.Q1 to     R41C10B.B0 Inst_mem_sync/lock_d2
+CTOF_DEL    ---     0.206     R41C10B.B0 to     R41C10B.F0 Inst_mem_sync/SLICE_20
+ROUTE         1     0.168     R41C10B.F0 to     R41C10B.D1 Inst_mem_sync/n1136
+CTOF_DEL    ---     0.206     R41C10B.D1 to     R41C10B.F1 Inst_mem_sync/SLICE_20
+ROUTE         1     0.484     R41C10B.F1 to     R41C10A.B1 Inst_mem_sync/n1473
+CTOF_DEL    ---     0.206     R41C10A.B1 to     R41C10A.F1 Inst_mem_sync/SLICE_23
+ROUTE         2     0.709     R41C10A.F1 to     R41C11A.A1 Inst_mem_sync/n5
+CTOF_DEL    ---     0.206     R41C11A.A1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.691     R41C11A.F1 to     R41C12D.B0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R41C12D.B0 to     R41C12D.F0 Inst_mem_sync/SLICE_30
+ROUTE         2     0.971     R41C12D.F0 to     R42C11B.CE Inst_mem_sync/sync_clk_c_enable_4 (to sync_clk_c)
+                  --------
+                    5.665   (26.2% logic, 73.8% route), 6 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_2:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R48C12A.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.341ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i6  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i1  (to sync_clk_c +)
+
+   Delay:               5.631ns  (22.7% logic, 77.3% route), 5 logic levels.
+
+ Constraint Details:
+
+      5.631ns physical path delay Inst_mem_sync/SLICE_10 to Inst_mem_sync/SLICE_12 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.341ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_10 to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R42C12A.CLK to     R42C12A.Q0 Inst_mem_sync/SLICE_10 (from sync_clk_c)
+ROUTE        22     1.079     R42C12A.Q0 to     R41C10A.C0 freeze
+CTOF_DEL    ---     0.206     R41C10A.C0 to     R41C10A.F0 Inst_mem_sync/SLICE_23
+ROUTE         2     0.900     R41C10A.F0 to     R41C10A.A1 Inst_mem_sync/n1332
+CTOF_DEL    ---     0.206     R41C10A.A1 to     R41C10A.F1 Inst_mem_sync/SLICE_23
+ROUTE         2     0.709     R41C10A.F1 to     R41C11A.A1 Inst_mem_sync/n5
+CTOF_DEL    ---     0.206     R41C11A.A1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.691     R41C11A.F1 to     R41C12D.B0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R41C12D.B0 to     R41C12D.F0 Inst_mem_sync/SLICE_30
+ROUTE         2     0.971     R41C12D.F0 to     R42C11B.CE Inst_mem_sync/sync_clk_c_enable_4 (to sync_clk_c)
+                  --------
+                    5.631   (22.7% logic, 77.3% route), 5 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C12A.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.326ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i4  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i1  (to sync_clk_c +)
+
+   Delay:               5.616ns  (22.8% logic, 77.2% route), 5 logic levels.
+
+ Constraint Details:
+
+      5.616ns physical path delay Inst_mem_sync/SLICE_0 to Inst_mem_sync/SLICE_12 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.326ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_0 to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R39C11B.CLK to     R39C11B.Q0 Inst_mem_sync/SLICE_0 (from sync_clk_c)
+ROUTE        10     1.166     R39C11B.Q0 to     R40C11C.B0 Inst_mem_sync/cs_memsync_3
+CTOF_DEL    ---     0.206     R40C11C.B0 to     R40C11C.F0 Inst_mem_sync/SLICE_39
+ROUTE         3     0.847     R40C11C.F0 to     R41C11C.B1 Inst_mem_sync/n4_adj_204
+CTOF_DEL    ---     0.206     R41C11C.B1 to     R41C11C.F1 Inst_mem_sync/SLICE_25
+ROUTE         8     0.660     R41C11C.F1 to     R41C11A.B1 Inst_mem_sync/n367
+CTOF_DEL    ---     0.206     R41C11A.B1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.691     R41C11A.F1 to     R41C12D.B0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R41C12D.B0 to     R41C12D.F0 Inst_mem_sync/SLICE_30
+ROUTE         2     0.971     R41C12D.F0 to     R42C11B.CE Inst_mem_sync/sync_clk_c_enable_4 (to sync_clk_c)
+                  --------
+                    5.616   (22.8% logic, 77.2% route), 5 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R39C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.313ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i1  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i1  (to sync_clk_c +)
+
+   Delay:               5.603ns  (22.9% logic, 77.1% route), 5 logic levels.
+
+ Constraint Details:
+
+      5.603ns physical path delay Inst_mem_sync/SLICE_12 to Inst_mem_sync/SLICE_12 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.313ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_12 to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R42C11B.CLK to     R42C11B.Q0 Inst_mem_sync/SLICE_12 (from sync_clk_c)
+ROUTE        19     1.614     R42C11B.Q0 to     R41C10C.B0 ready_c_0
+CTOF_DEL    ---     0.206     R41C10C.B0 to     R41C10C.F0 Inst_mem_sync/SLICE_47
+ROUTE         1     0.337     R41C10C.F0 to     R41C10A.C1 Inst_mem_sync/n1198
+CTOF_DEL    ---     0.206     R41C10A.C1 to     R41C10A.F1 Inst_mem_sync/SLICE_23
+ROUTE         2     0.709     R41C10A.F1 to     R41C11A.A1 Inst_mem_sync/n5
+CTOF_DEL    ---     0.206     R41C11A.A1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.691     R41C11A.F1 to     R41C12D.B0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R41C12D.B0 to     R41C12D.F0 Inst_mem_sync/SLICE_30
+ROUTE         2     0.971     R41C12D.F0 to     R42C11B.CE Inst_mem_sync/sync_clk_c_enable_4 (to sync_clk_c)
+                  --------
+                    5.603   (22.9% logic, 77.1% route), 5 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R42C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.286ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i5  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i2  (to sync_clk_c +)
+
+   Delay:               5.576ns  (23.0% logic, 77.0% route), 5 logic levels.
+
+ Constraint Details:
+
+      5.576ns physical path delay Inst_mem_sync/SLICE_13 to Inst_mem_sync/SLICE_14 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.286ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_13 to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R39C11A.CLK to     R39C11A.Q0 Inst_mem_sync/SLICE_13 (from sync_clk_c)
+ROUTE        11     1.331     R39C11A.Q0 to     R40C11C.A0 stop
+CTOF_DEL    ---     0.206     R40C11C.A0 to     R40C11C.F0 Inst_mem_sync/SLICE_39
+ROUTE         3     0.847     R40C11C.F0 to     R41C11C.B1 Inst_mem_sync/n4_adj_204
+CTOF_DEL    ---     0.206     R41C11C.B1 to     R41C11C.F1 Inst_mem_sync/SLICE_25
+ROUTE         8     0.660     R41C11C.F1 to     R41C11A.B1 Inst_mem_sync/n367
+CTOF_DEL    ---     0.206     R41C11A.B1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.730     R41C11A.F1 to     R39C12B.D0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R39C12B.D0 to     R39C12B.F0 Inst_mem_sync/SLICE_29
+ROUTE         3     0.727     R39C12B.F0 to     R40C11D.CE Inst_mem_sync/sync_clk_c_enable_6 (to sync_clk_c)
+                  --------
+                    5.576   (23.0% logic, 77.0% route), 5 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R39C11A.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R40C11D.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.272ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i2  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i2  (to sync_clk_c +)
+
+   Delay:               5.562ns  (26.7% logic, 73.3% route), 6 logic levels.
+
+ Constraint Details:
+
+      5.562ns physical path delay Inst_mem_sync/SLICE_14 to Inst_mem_sync/SLICE_14 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.272ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_14 to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R40C11D.CLK to     R40C11D.Q0 Inst_mem_sync/SLICE_14 (from sync_clk_c)
+ROUTE        19     1.257     R40C11D.Q0 to     R41C10B.D0 uddcntln
+CTOF_DEL    ---     0.206     R41C10B.D0 to     R41C10B.F0 Inst_mem_sync/SLICE_20
+ROUTE         1     0.168     R41C10B.F0 to     R41C10B.D1 Inst_mem_sync/n1136
+CTOF_DEL    ---     0.206     R41C10B.D1 to     R41C10B.F1 Inst_mem_sync/SLICE_20
+ROUTE         1     0.484     R41C10B.F1 to     R41C10A.B1 Inst_mem_sync/n1473
+CTOF_DEL    ---     0.206     R41C10A.B1 to     R41C10A.F1 Inst_mem_sync/SLICE_23
+ROUTE         2     0.709     R41C10A.F1 to     R41C11A.A1 Inst_mem_sync/n5
+CTOF_DEL    ---     0.206     R41C11A.A1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.730     R41C11A.F1 to     R39C12B.D0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R39C12B.D0 to     R39C12B.F0 Inst_mem_sync/SLICE_29
+ROUTE         3     0.727     R39C12B.F0 to     R40C11D.CE Inst_mem_sync/sync_clk_c_enable_6 (to sync_clk_c)
+                  --------
+                    5.562   (26.7% logic, 73.3% route), 6 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R40C11D.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R40C11D.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 3.229ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i4  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i2  (to sync_clk_c +)
+
+   Delay:               5.519ns  (23.2% logic, 76.8% route), 5 logic levels.
+
+ Constraint Details:
+
+      5.519ns physical path delay Inst_mem_sync/SLICE_0 to Inst_mem_sync/SLICE_14 exceeds
+      2.173ns delay constraint less
+      0.000ns skew and
+     -0.117ns CE_SET requirement (totaling 2.290ns) by 3.229ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_0 to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.457    R39C11B.CLK to     R39C11B.Q0 Inst_mem_sync/SLICE_0 (from sync_clk_c)
+ROUTE        10     1.172     R39C11B.Q0 to     R41C10A.A0 Inst_mem_sync/cs_memsync_3
+CTOF_DEL    ---     0.206     R41C10A.A0 to     R41C10A.F0 Inst_mem_sync/SLICE_23
+ROUTE         2     0.900     R41C10A.F0 to     R41C10A.A1 Inst_mem_sync/n1332
+CTOF_DEL    ---     0.206     R41C10A.A1 to     R41C10A.F1 Inst_mem_sync/SLICE_23
+ROUTE         2     0.709     R41C10A.F1 to     R41C11A.A1 Inst_mem_sync/n5
+CTOF_DEL    ---     0.206     R41C11A.A1 to     R41C11A.F1 Inst_mem_sync/SLICE_28
+ROUTE         2     0.730     R41C11A.F1 to     R39C12B.D0 Inst_mem_sync/n534
+CTOF_DEL    ---     0.206     R39C12B.D0 to     R39C12B.F0 Inst_mem_sync/SLICE_29
+ROUTE         3     0.727     R39C12B.F0 to     R40C11D.CE Inst_mem_sync/sync_clk_c_enable_6 (to sync_clk_c)
+                  --------
+                    5.519   (23.2% logic, 76.8% route), 5 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R39C11B.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     2.117       A7.PADDI to    R40C11D.CLK sync_clk_c
+                  --------
+                    2.117   (0.0% logic, 100.0% route), 0 logic levels.
+
+Warning: 176.554MHz is the maximum frequency for this preference.
+
+
+================================================================================
+<A name="par_twr_pref_0_1"></A>Internal Preference: Timing Rule Check
+            9 items scored, 9 timing errors detected.
+--------------------------------------------------------------------------------
+This section of the Trace report will identify any inherent timing rule violations
+in the design. These rules may be affected by other preferences.
+
+
+Error: dqs_0_MGIOL exceeds ECLK to DQSW skew range from -0.128ns to -0.200ns
+
+   Max skew of -0.688ns meets timing requirement of -0.200ns by 0.488ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L32A.ECLK eclko (to dqsw0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---     0.000    LDQS32.ECLK to    LDQS32.DQSW Inst6_DQSBUFM0
+ROUTE         1     0.775    LDQS32.DQSW to  IOL_L32A.DQSW dqsw0
+                  --------
+                    2.633   (32.9% logic, 67.1% route), 3 logic levels.
+
+   Min skew of -0.862ns exceeds timing requirement of -0.128ns by 0.734ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L32A.ECLK eclko (to dqsw0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---     0.000    LDQS32.ECLK to    LDQS32.DQSW Inst6_DQSBUFM0
+ROUTE         1     0.775    LDQS32.DQSW to  IOL_L32A.DQSW dqsw0
+                  --------
+                    2.824   (33.6% logic, 66.4% route), 3 logic levels.
+
+
+Error: dq_0[0]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L26D.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L26D.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L26D.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L26D.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+
+Error: dq_0[1]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L29A.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L29A.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L29A.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L29A.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+
+Error: dq_0[2]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L29C.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L29C.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L29C.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L29C.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+
+Error: dq_0[3]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L29D.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L29D.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L29D.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L29D.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+
+Error: dq_0[4]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L32C.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L32C.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L32C.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L32C.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+
+Error: dq_0[5]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L35A.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L35A.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L35A.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L35A.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+
+Error: dq_0[6]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L35C.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L35C.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L35C.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L35C.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+
+Error: dq_0[7]_MGIOL exceeds ECLK to DQSW270 skew range from -0.118ns to -0.180ns
+
+   Max skew of -0.479ns meets timing requirement of -0.180ns by 0.299ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to  IOL_L35D.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.945   (44.5% logic, 55.5% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.866         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.472       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L35D.DQSW270 dqsw270_0
+                  --------
+                    2.424   (27.1% logic, 72.9% route), 3 logic levels.
+
+   Min skew of -0.653ns exceeds timing requirement of -0.118ns by 0.535ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.520 *NC0_BK6.ECLKO to  IOL_L35D.ECLK eclko (to dqsw270_0)
+                  --------
+                    1.962   (48.4% logic, 51.6% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.950         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.492       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.607 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.209    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.775 LDQS32.DQSW270 to *_L35D.DQSW270 dqsw270_0
+                  --------
+                    2.615   (28.3% logic, 71.7% route), 3 logic levels.
+
+<A name="ptwr_set_rs"></A><B><U><big>Report Summary</big></U></B>
+--------------
+----------------------------------------------------------------------------
+Preference                              |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "sync_clk_c" 460.193000   |             |             |
+MHz ;                                   |  460.193 MHz|  176.554 MHz|   5 *
+                                        |             |             |
+Timing Rule Check                       |            -|            -|   0 *
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+2 preferences(marked by "*" above) not met.
+
+----------------------------------------------------------------------------
+Critical Nets                           |   Loads|  Errors| % of total
+----------------------------------------------------------------------------
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/n534">Inst_mem_sync/n534</a>                      |       2|     145|     30.15%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/sync_clk_c_enable_6">Inst_mem_sync/sync_clk_c_enable_6</a>       |       3|     132|     27.44%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/sync_clk_c_enable_4">Inst_mem_sync/sync_clk_c_enable_4</a>       |       2|      88|     18.30%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/n367">Inst_mem_sync/n367</a>                      |       8|      80|     16.63%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/n5">Inst_mem_sync/n5</a>                        |       2|      78|     16.22%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/n10">Inst_mem_sync/n10</a>                       |       4|      73|     15.18%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/n365">Inst_mem_sync/n365</a>                      |       4|      72|     14.97%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/n4_adj_204">Inst_mem_sync/n4_adj_204</a>                |       3|      68|     14.14%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=freeze">freeze</a>                                  |      22|      67|     13.93%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=Inst_mem_sync/count_2__N_189">Inst_mem_sync/count_2__N_189</a>            |       5|      61|     12.68%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=uddcntln">uddcntln</a>                                |      19|      59|     12.27%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=pause_sync">pause_sync</a>                              |      20|      58|     12.06%
+                                        |        |        |
+<a href="bali://?app=PHYSICAL_VIEW&amp;sig=LocateNet&amp;args=stop">stop</a>                                    |      11|      58|     12.06%
+                                        |        |        |
+----------------------------------------------------------------------------
+
+
+<A name="ptwr_set_clkda"></A><B><U><big>Clock Domains Analysis</big></U></B>
+------------------------
+
+Found 7 clocks:
+
+Clock Domain: sync_clk_c   Source: sync_clk.PAD   Loads: 15
+   Covered under: FREQUENCY NET "sync_clk_c" 460.193000 MHz ;
+
+Clock Domain: sclk_c   Source: Inst4_CLKDIVF.CDIVX   Loads: 11
+   No transfer within this clock domain is found
+
+Clock Domain: eclko   Source: Inst3_ECLKSYNCB.ECLKO   Loads: 12
+   No transfer within this clock domain is found
+
+Clock Domain: dqsw270_0   Source: Inst6_DQSBUFM0.DQSW270   Loads: 8
+   No transfer within this clock domain is found
+
+   Data transfers from:
+   Clock Domain: eclko   Source: Inst3_ECLKSYNCB.ECLKO
+      Covered under: Timing Rule Check   Transfers: 8
+
+Clock Domain: dqsw0   Source: Inst6_DQSBUFM0.DQSW   Loads: 1
+   No transfer within this clock domain is found
+
+   Data transfers from:
+   Clock Domain: eclko   Source: Inst3_ECLKSYNCB.ECLKO
+      Covered under: Timing Rule Check   Transfers: 1
+
+Clock Domain: dqsr90_0   Source: Inst6_DQSBUFM0.DQSR90   Loads: 8
+   No transfer within this clock domain is found
+
+Clock Domain: clkop_c   Source: clkop.PAD   Loads: 1
+   No transfer within this clock domain is found
+
+
+<A name="ptwr_set_ts"></A><B><U><big>Timing summary (Setup):</big></U></B>
+---------------
+
+Timing errors: 481  Score: 735821
+Cumulative negative slack: 735821
+
+Constraints cover 540 paths, 1 nets, and 385 connections (71.83% coverage)
+
+--------------------------------------------------------------------------------
+<A name="Par_Twr_hold"></A><B><U><big>Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.14.0.75.2</big></U></B>
+Wed Dec 02 17:26:50 2026
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+<A name="ptwr_hold_ri"></A><B><U><big>Report Information</big></U></B>
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 7 -sphld m -o Forus_impl1.twr -gui -msgset C:/Users/kg5in/Documents/GitHub/forus/lattice/promote.xml Forus_impl1.ncd Forus_impl1.prf 
+Design file:     forus_impl1.ncd
+Preference file: forus_impl1.prf
+Device,speed:    LFE5U-25F,m
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+<A name="ptwr_hold_ps"></A><B><U><big>Preference Summary</big></U></B>
+
+<LI><A href='#par_twr_pref_1_0' Target='right'>FREQUENCY NET "sync_clk_c" 460.193000 MHz (0 errors)</A></LI>            531 items scored, 0 timing errors detected.
+
+<FONT COLOR=red><LI><A href='#par_twr_pref_1_1' Target='right'><FONT COLOR=red>Timing Rule Check(9 errors)</FONT></A></LI>
+</FONT>            9 items scored, 9 timing errors detected.
+
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+<A name="par_twr_pref_1_0"></A>Preference: FREQUENCY NET "sync_clk_c" 460.193000 MHz ;
+            531 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 0.170ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/count_FSM_i4  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/count_FSM_i5  (to sync_clk_c +)
+
+   Delay:               0.287ns  (56.1% logic, 43.9% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.287ns physical path delay Inst_mem_sync/SLICE_3 to Inst_mem_sync/SLICE_7 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.170ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_3 to Inst_mem_sync/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.161    R41C13D.CLK to     R41C13D.Q1 Inst_mem_sync/SLICE_3 (from sync_clk_c)
+ROUTE         1     0.126     R41C13D.Q1 to     R41C13C.M1 Inst_mem_sync/n136 (to sync_clk_c)
+                  --------
+                    0.287   (56.1% logic, 43.9% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13D.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13C.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.170ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/count_FSM_i1  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/count_FSM_i2  (to sync_clk_c +)
+
+   Delay:               0.287ns  (56.1% logic, 43.9% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.287ns physical path delay Inst_mem_sync/SLICE_4 to Inst_mem_sync/SLICE_4 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.170ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_4 to Inst_mem_sync/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.161    R42C13B.CLK to     R42C13B.Q1 Inst_mem_sync/SLICE_4 (from sync_clk_c)
+ROUTE         1     0.126     R42C13B.Q1 to     R42C13B.M0 Inst_mem_sync/n139 (to sync_clk_c)
+                  --------
+                    0.287   (56.1% logic, 43.9% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R42C13B.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R42C13B.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.171ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/count_FSM_i0  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/count_FSM_i1  (to sync_clk_c +)
+
+   Delay:               0.288ns  (56.3% logic, 43.8% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.288ns physical path delay Inst_mem_sync/SLICE_5 to Inst_mem_sync/SLICE_4 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.171ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_5 to Inst_mem_sync/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.162    R42C13A.CLK to     R42C13A.Q0 Inst_mem_sync/SLICE_5 (from sync_clk_c)
+ROUTE         1     0.126     R42C13A.Q0 to     R42C13B.M1 Inst_mem_sync/n140 (to sync_clk_c)
+                  --------
+                    0.288   (56.3% logic, 43.8% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R42C13A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R42C13B.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.171ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/lock_d1_191  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/lock_d2_192  (to sync_clk_c +)
+
+   Delay:               0.288ns  (56.3% logic, 43.8% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.288ns physical path delay Inst_mem_sync/SLICE_2 to Inst_mem_sync/SLICE_2 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.171ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_2 to Inst_mem_sync/SLICE_2:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.162    R48C12A.CLK to     R48C12A.Q0 Inst_mem_sync/SLICE_2 (from sync_clk_c)
+ROUTE         1     0.126     R48C12A.Q0 to     R48C12A.M1 Inst_mem_sync/lock_d1 (to sync_clk_c)
+                  --------
+                    0.288   (56.3% logic, 43.8% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_2:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R48C12A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_2:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R48C12A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.172ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/count_FSM_i5  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/count_FSM_i6  (to sync_clk_c +)
+
+   Delay:               0.289ns  (55.7% logic, 44.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.289ns physical path delay Inst_mem_sync/SLICE_7 to Inst_mem_sync/SLICE_3 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.172ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_7 to Inst_mem_sync/SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.161    R41C13C.CLK to     R41C13C.Q1 Inst_mem_sync/SLICE_7 (from sync_clk_c)
+ROUTE         4     0.128     R41C13C.Q1 to     R41C13D.M0 Inst_mem_sync/ns_memsync_5__N_23 (to sync_clk_c)
+                  --------
+                    0.289   (55.7% logic, 44.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13C.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13D.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.176ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/flag_i2  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/flag_i2  (to sync_clk_c +)
+
+   Delay:               0.294ns  (80.6% logic, 19.4% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.294ns physical path delay Inst_mem_sync/SLICE_1 to Inst_mem_sync/SLICE_1 meets
+      0.118ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.176ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_1 to Inst_mem_sync/SLICE_1:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.162    R39C12A.CLK to     R39C12A.Q0 Inst_mem_sync/SLICE_1 (from sync_clk_c)
+ROUTE         9     0.057     R39C12A.Q0 to     R39C12A.D0 Inst_mem_sync/flag_1
+CTOF_DEL    ---     0.075     R39C12A.D0 to     R39C12A.F0 Inst_mem_sync/SLICE_1
+ROUTE         1     0.000     R39C12A.F0 to    R39C12A.DI0 Inst_mem_sync/flag_d_1 (to sync_clk_c)
+                  --------
+                    0.294   (80.6% logic, 19.4% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_1:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R39C12A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_1:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R39C12A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.186ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/count_FSM_i6  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/count_FSM_i7  (to sync_clk_c +)
+
+   Delay:               0.303ns  (53.5% logic, 46.5% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.303ns physical path delay Inst_mem_sync/SLICE_3 to Inst_mem_sync/SLICE_7 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.186ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_3 to Inst_mem_sync/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.162    R41C13D.CLK to     R41C13D.Q0 Inst_mem_sync/SLICE_3 (from sync_clk_c)
+ROUTE         1     0.141     R41C13D.Q0 to     R41C13C.M0 Inst_mem_sync/n134 (to sync_clk_c)
+                  --------
+                    0.303   (53.5% logic, 46.5% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13D.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13C.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.192ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/count_FSM_i3  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/count_FSM_i4  (to sync_clk_c +)
+
+   Delay:               0.309ns  (52.4% logic, 47.6% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.309ns physical path delay Inst_mem_sync/SLICE_32 to Inst_mem_sync/SLICE_3 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.192ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_32 to Inst_mem_sync/SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.162    R41C12A.CLK to     R41C12A.Q0 Inst_mem_sync/SLICE_32 (from sync_clk_c)
+ROUTE        12     0.147     R41C12A.Q0 to     R41C13D.M1 Inst_mem_sync/ns_memsync_5__N_151 (to sync_clk_c)
+                  --------
+                    0.309   (52.4% logic, 47.6% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_32:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C12A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13D.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.254ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/cs_memsync_i6  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/cs_memsync_i6  (to sync_clk_c +)
+
+   Delay:               0.372ns  (63.7% logic, 36.3% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.372ns physical path delay Inst_mem_sync/SLICE_10 to Inst_mem_sync/SLICE_10 meets
+      0.118ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.254ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_10 to Inst_mem_sync/SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.162    R42C12A.CLK to     R42C12A.Q0 Inst_mem_sync/SLICE_10 (from sync_clk_c)
+ROUTE        22     0.135     R42C12A.Q0 to     R42C12A.C0 freeze
+CTOF_DEL    ---     0.075     R42C12A.C0 to     R42C12A.F0 Inst_mem_sync/SLICE_10
+ROUTE         1     0.000     R42C12A.F0 to    R42C12A.DI0 Inst_mem_sync/ns_memsync_5 (to sync_clk_c)
+                  --------
+                    0.372   (63.7% logic, 36.3% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R42C12A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R42C12A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.256ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Inst_mem_sync/count_FSM_i7  (from sync_clk_c +)
+   Destination:    FF         Data in        Inst_mem_sync/count_FSM_i0  (to sync_clk_c +)
+
+   Delay:               0.373ns  (43.4% logic, 56.6% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.373ns physical path delay Inst_mem_sync/SLICE_7 to Inst_mem_sync/SLICE_5 meets
+      0.117ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.117ns) by 0.256ns
+
+ Physical Path Details:
+
+      Data path Inst_mem_sync/SLICE_7 to Inst_mem_sync/SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.162    R41C13C.CLK to     R41C13C.Q0 Inst_mem_sync/SLICE_7 (from sync_clk_c)
+ROUTE         3     0.211     R41C13C.Q0 to     R42C13A.M0 Inst_mem_sync/ns_memsync_5__N_19 (to sync_clk_c)
+                  --------
+                    0.373   (43.4% logic, 56.6% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path sync_clk to Inst_mem_sync/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R41C13C.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path sync_clk to Inst_mem_sync/SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        15     0.715       A7.PADDI to    R42C13A.CLK sync_clk_c
+                  --------
+                    0.715   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+================================================================================
+<A name="par_twr_pref_1_1"></A>Internal Preference: Timing Rule Check
+            9 items scored, 9 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Error: dqs_0_MGIOL exceeds ECLK to DQSW skew range from -0.053ns to -0.078ns
+
+   Max skew of -0.226ns meets timing requirement of -0.078ns by 0.148ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L32A.ECLK eclko (to dqsw0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---     0.000    LDQS32.ECLK to    LDQS32.DQSW Inst6_DQSBUFM0
+ROUTE         1     0.316    LDQS32.DQSW to  IOL_L32A.DQSW dqsw0
+                  --------
+                    1.196   (44.7% logic, 55.3% route), 3 logic levels.
+
+   Min skew of -0.406ns exceeds timing requirement of -0.053ns by 0.353ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L32A.ECLK eclko (to dqsw0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---     0.000    LDQS32.ECLK to    LDQS32.DQSW Inst6_DQSBUFM0
+ROUTE         1     0.316    LDQS32.DQSW to  IOL_L32A.DQSW dqsw0
+                  --------
+                    1.370   (44.5% logic, 55.5% route), 3 logic levels.
+
+
+Error: dq_0[0]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L26D.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L26D.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L26D.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L26D.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+
+Error: dq_0[1]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L29A.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L29A.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L29A.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L29A.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+
+Error: dq_0[2]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L29C.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L29C.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L29C.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L29C.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+
+Error: dq_0[3]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L29D.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L29D.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L29D.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L29D.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+
+Error: dq_0[4]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L32C.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L32C.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L32C.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L32C.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+
+Error: dq_0[5]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L35A.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L35A.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L35A.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L35A.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+
+Error: dq_0[6]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L35C.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L35C.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L35C.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L35C.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+
+Error: dq_0[7]_MGIOL exceeds ECLK to DQSW270 skew range from -0.049ns to -0.069ns
+
+   Max skew of -0.151ns meets timing requirement of -0.069ns by 0.082ns
+
+   Max ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to  IOL_L35D.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.970   (55.2% logic, 44.8% route), 2 logic levels.
+
+   Min DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.535         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.196       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L35D.DQSW270 dqsw270_0
+                  --------
+                    1.121   (41.0% logic, 59.0% route), 3 logic levels.
+
+   Min skew of -0.331ns exceeds timing requirement of -0.049ns by 0.282ns
+
+   Min ECLK:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.149 *NC0_BK6.ECLKO to  IOL_L35D.ECLK eclko (to dqsw270_0)
+                  --------
+                    0.964   (63.3% logic, 36.7% route), 2 logic levels.
+
+   Max DQSW270:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+PADI_DEL    ---     0.610         K1.PAD to       K1.PADDI clkop
+ROUTE         1     0.205       K1.PADDI to *NC0_BK6.ECLKI clkop_c
+C2OUT_DEL   ---     0.000 *NC0_BK6.ECLKI to *NC0_BK6.ECLKO Inst3_ECLKSYNCB
+ROUTE        12     0.239 *NC0_BK6.ECLKO to    LDQS32.ECLK eclko
+S2DQSW_DEL  ---    -0.075    LDQS32.ECLK to LDQS32.DQSW270 Inst6_DQSBUFM0
+ROUTE         8     0.316 LDQS32.DQSW270 to *_L35D.DQSW270 dqsw270_0
+                  --------
+                    1.295   (41.3% logic, 58.7% route), 3 logic levels.
+
+<A name="ptwr_hold_rs"></A><B><U><big>Report Summary</big></U></B>
+--------------
+----------------------------------------------------------------------------
+Preference(MIN Delays)                  |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "sync_clk_c" 460.193000   |             |             |
+MHz ;                                   |     0.000 ns|     0.170 ns|   1  
+                                        |             |             |
+Timing Rule Check                       |            -|            -|   0 *
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+1 preference(marked by "*" above) not met.
+
+No net is responsible for more than 10% of the timing errors.
+
+
+<A name="ptwr_hold_clkda"></A><B><U><big>Clock Domains Analysis</big></U></B>
+------------------------
+
+Found 7 clocks:
+
+Clock Domain: sync_clk_c   Source: sync_clk.PAD   Loads: 15
+   Covered under: FREQUENCY NET "sync_clk_c" 460.193000 MHz ;
+
+Clock Domain: sclk_c   Source: Inst4_CLKDIVF.CDIVX   Loads: 11
+   No transfer within this clock domain is found
+
+Clock Domain: eclko   Source: Inst3_ECLKSYNCB.ECLKO   Loads: 12
+   No transfer within this clock domain is found
+
+Clock Domain: dqsw270_0   Source: Inst6_DQSBUFM0.DQSW270   Loads: 8
+   No transfer within this clock domain is found
+
+   Data transfers from:
+   Clock Domain: eclko   Source: Inst3_ECLKSYNCB.ECLKO
+      Covered under: Timing Rule Check   Transfers: 8
+
+Clock Domain: dqsw0   Source: Inst6_DQSBUFM0.DQSW   Loads: 1
+   No transfer within this clock domain is found
+
+   Data transfers from:
+   Clock Domain: eclko   Source: Inst3_ECLKSYNCB.ECLKO
+      Covered under: Timing Rule Check   Transfers: 1
+
+Clock Domain: dqsr90_0   Source: Inst6_DQSBUFM0.DQSR90   Loads: 8
+   No transfer within this clock domain is found
+
+Clock Domain: clkop_c   Source: clkop.PAD   Loads: 1
+   No transfer within this clock domain is found
+
+
+<A name="ptwr_hold_ts"></A><B><U><big>Timing summary (Hold):</big></U></B>
+---------------
+
+Timing errors: 9  Score: 2609
+Cumulative negative slack: 2609
+
+Constraints cover 540 paths, 1 nets, and 385 connections (71.83% coverage)
+
+
+
+<A name="ptwr_ts"></A><B><U><big>Timing summary (Setup and Hold):</big></U></B>
+---------------
+
+Timing errors: 481 (setup), 9 (hold)
+Score: 735821 (setup), 2609 (hold)
+Cumulative negative slack: 738430 (735821+2609)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

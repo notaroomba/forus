@@ -1,0 +1,189 @@
+--------------------------------------------------------------------------------
+Lattice Synthesis Timing Report, Version  
+Wed Dec 02 17:26:30 2026
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Design:     ddr3l
+Constraint file:  
+Report level:    verbose report, limited to 3 items per constraint
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Constraint: create_clock -period 5.000000 -name clk0 [get_nets sync_clk_c]
+            571 items scored, 373 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Error:  The following path violates requirements by 3.864ns
+
+ Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
+
+   Source:         FD1P3AY    CK             \Inst_mem_sync/cs_memsync_i2  (from sync_clk_c +)
+   Destination:    FD1P3AY    SP             \Inst_mem_sync/cs_memsync_i2  (to sync_clk_c +)
+
+   Delay:                   8.974ns  (18.6% logic, 81.4% route), 6 logic levels.
+
+ Constraint Details:
+
+      8.974ns data_path \Inst_mem_sync/cs_memsync_i2 to \Inst_mem_sync/cs_memsync_i2 violates
+      5.000ns delay constraint less
+     -0.110ns LCE_S requirement (totaling 5.110ns) by 3.864ns
+
+ Path Details: \Inst_mem_sync/cs_memsync_i2 to \Inst_mem_sync/cs_memsync_i2
+
+   Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
+L_CO        ---     0.511             CK to Q              \Inst_mem_sync/cs_memsync_i2 (from sync_clk_c)
+Route        19   e 1.708                                  uddcntln
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_3_lut
+Route         1   e 1.020                                  \Inst_mem_sync/n1136
+LUT4        ---     0.232              C to Z              \Inst_mem_sync/n17_bdd_4_lut_4_lut
+Route         1   e 1.020                                  \Inst_mem_sync/n1473
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_4_lut
+Route         2   e 1.158                                  \Inst_mem_sync/n5
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_3_lut_adj_89
+Route         2   e 1.158                                  \Inst_mem_sync/n534
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_4_lut_adj_72
+Route         3   e 1.239                                  \Inst_mem_sync/sync_clk_c_enable_6
+                  --------
+                    8.974  (18.6% logic, 81.4% route), 6 logic levels.
+
+
+Error:  The following path violates requirements by 3.864ns
+
+ Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
+
+   Source:         FD1P3AY    CK             \Inst_mem_sync/cs_memsync_i2  (from sync_clk_c +)
+   Destination:    FD1P3AX    SP             \Inst_mem_sync/cs_memsync_i5  (to sync_clk_c +)
+
+   Delay:                   8.974ns  (18.6% logic, 81.4% route), 6 logic levels.
+
+ Constraint Details:
+
+      8.974ns data_path \Inst_mem_sync/cs_memsync_i2 to \Inst_mem_sync/cs_memsync_i5 violates
+      5.000ns delay constraint less
+     -0.110ns LCE_S requirement (totaling 5.110ns) by 3.864ns
+
+ Path Details: \Inst_mem_sync/cs_memsync_i2 to \Inst_mem_sync/cs_memsync_i5
+
+   Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
+L_CO        ---     0.511             CK to Q              \Inst_mem_sync/cs_memsync_i2 (from sync_clk_c)
+Route        19   e 1.708                                  uddcntln
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_3_lut
+Route         1   e 1.020                                  \Inst_mem_sync/n1136
+LUT4        ---     0.232              C to Z              \Inst_mem_sync/n17_bdd_4_lut_4_lut
+Route         1   e 1.020                                  \Inst_mem_sync/n1473
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_4_lut
+Route         2   e 1.158                                  \Inst_mem_sync/n5
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_3_lut_adj_89
+Route         2   e 1.158                                  \Inst_mem_sync/n534
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_4_lut_adj_72
+Route         3   e 1.239                                  \Inst_mem_sync/sync_clk_c_enable_6
+                  --------
+                    8.974  (18.6% logic, 81.4% route), 6 logic levels.
+
+
+Error:  The following path violates requirements by 3.864ns
+
+ Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
+
+   Source:         FD1P3AY    CK             \Inst_mem_sync/cs_memsync_i2  (from sync_clk_c +)
+   Destination:    FD1P3AX    SP             \Inst_mem_sync/cs_memsync_i4  (to sync_clk_c +)
+
+   Delay:                   8.974ns  (18.6% logic, 81.4% route), 6 logic levels.
+
+ Constraint Details:
+
+      8.974ns data_path \Inst_mem_sync/cs_memsync_i2 to \Inst_mem_sync/cs_memsync_i4 violates
+      5.000ns delay constraint less
+     -0.110ns LCE_S requirement (totaling 5.110ns) by 3.864ns
+
+ Path Details: \Inst_mem_sync/cs_memsync_i2 to \Inst_mem_sync/cs_memsync_i4
+
+   Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
+L_CO        ---     0.511             CK to Q              \Inst_mem_sync/cs_memsync_i2 (from sync_clk_c)
+Route        19   e 1.708                                  uddcntln
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_3_lut
+Route         1   e 1.020                                  \Inst_mem_sync/n1136
+LUT4        ---     0.232              C to Z              \Inst_mem_sync/n17_bdd_4_lut_4_lut
+Route         1   e 1.020                                  \Inst_mem_sync/n1473
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_4_lut
+Route         2   e 1.158                                  \Inst_mem_sync/n5
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_3_lut_adj_89
+Route         2   e 1.158                                  \Inst_mem_sync/n534
+LUT4        ---     0.232              B to Z              \Inst_mem_sync/i1_4_lut_adj_72
+Route         3   e 1.239                                  \Inst_mem_sync/sync_clk_c_enable_6
+                  --------
+                    8.974  (18.6% logic, 81.4% route), 6 logic levels.
+
+Warning: 8.864 ns is the maximum delay for this constraint.
+
+
+Timing Report Summary
+--------------
+--------------------------------------------------------------------------------
+Constraint                              |   Constraint|       Actual|Levels
+--------------------------------------------------------------------------------
+                                        |             |             |
+create_clock -period 5.000000 -name     |             |             |
+clk0 [get_nets sync_clk_c]              |     5.000 ns|     8.864 ns|     6 *
+                                        |             |             |
+--------------------------------------------------------------------------------
+
+
+1 constraints not met.
+
+--------------------------------------------------------------------------------
+Critical Nets                           |   Loads|  Errors| % of total
+--------------------------------------------------------------------------------
+\Inst_mem_sync/n534                     |       2|     145|     38.87%
+                                        |        |        |
+\Inst_mem_sync/sync_clk_c_enable_6      |       3|     111|     29.76%
+                                        |        |        |
+\Inst_mem_sync/n5                       |       2|      78|     20.91%
+                                        |        |        |
+\Inst_mem_sync/n10                      |       4|      70|     18.77%
+                                        |        |        |
+\Inst_mem_sync/n365                     |       4|      70|     18.77%
+                                        |        |        |
+\Inst_mem_sync/sync_clk_c_enable_4      |       2|      70|     18.77%
+                                        |        |        |
+\Inst_mem_sync/n367                     |       8|      66|     17.69%
+                                        |        |        |
+freeze                                  |      22|      54|     14.48%
+                                        |        |        |
+\Inst_mem_sync/n4_adj_204               |       3|      51|     13.67%
+                                        |        |        |
+stop                                    |      11|      51|     13.67%
+                                        |        |        |
+\Inst_mem_sync/count_2__N_189           |       8|      48|     12.87%
+                                        |        |        |
+\Inst_mem_sync/n1181                    |       1|      48|     12.87%
+                                        |        |        |
+uddcntln                                |      19|      48|     12.87%
+                                        |        |        |
+\Inst_mem_sync/cs_memsync[3]            |      10|      41|     10.99%
+                                        |        |        |
+ready_c_0                               |      19|      40|     10.72%
+                                        |        |        |
+--------------------------------------------------------------------------------
+
+
+Timing summary:
+---------------
+
+Timing errors: 373  Score: 668503
+
+Constraints cover  571 paths, 95 nets, and 292 connections (50.9% coverage)
+
+
+Peak memory: 102658048 bytes, TRCE: 106496 bytes, DLYMAN: 0 bytes
+CPU_TIME_REPORT: 0 secs 

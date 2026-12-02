@@ -1,0 +1,1462 @@
+(edif ddr3l
+  (edifVersion 2 0 0)
+  (edifLevel 0)
+  (keywordMap (keywordLevel 0))
+  (status
+    (written
+      (timestamp 2026 12 2 17 26 24)
+      (program "SCUBA" (version "Diamond (64-bit) 3.14.0.75.2"))))
+      (comment "C:\lscc\diamond\3.14\ispfpga\bin\nt64\scuba.exe -w -n ddr3l -lang verilog -synth lse -bus_exp 7 -bb -arch sa5p00 -type iol -mode DDR3L -io_type SSTL135_I -freq_in 400 -gear 4 -dqs 1 8 -dqs_diff -dqs_deli -257 -dqs_delo -257 -dqs_perside 4 -fdc C:/Users/kg5in/Documents/GitHub/forus/lattice/ddr3l/ddr3l.fdc ")
+  (library ORCLIB
+    (edifLevel 0)
+    (technology
+      (numberDefinition))
+    (cell OR2
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port A
+            (direction INPUT))
+          (port B
+            (direction INPUT))
+          (port Z
+            (direction OUTPUT)))))
+    (cell VLO
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port Z
+            (direction OUTPUT)))))
+    (cell BB
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port I
+            (direction INPUT))
+          (port T
+            (direction INPUT))
+          (port O
+            (direction OUTPUT))
+          (port B
+            (direction INOUT)))))
+    (cell DDRDLLA
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port CLK
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port UDDCNTLN
+            (direction INPUT))
+          (port FREEZE
+            (direction INPUT))
+          (port DDRDEL
+            (direction OUTPUT))
+          (port LOCK
+            (direction OUTPUT))
+          (port DCNTL7
+            (direction OUTPUT))
+          (port DCNTL6
+            (direction OUTPUT))
+          (port DCNTL5
+            (direction OUTPUT))
+          (port DCNTL4
+            (direction OUTPUT))
+          (port DCNTL3
+            (direction OUTPUT))
+          (port DCNTL2
+            (direction OUTPUT))
+          (port DCNTL1
+            (direction OUTPUT))
+          (port DCNTL0
+            (direction OUTPUT)))))
+    (cell DELAYG
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port A
+            (direction INPUT))
+          (port Z
+            (direction OUTPUT)))))
+    (cell IDDRX2DQA
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port SCLK
+            (direction INPUT))
+          (port ECLK
+            (direction INPUT))
+          (port DQSR90
+            (direction INPUT))
+          (port D
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port RDPNTR2
+            (direction INPUT))
+          (port RDPNTR1
+            (direction INPUT))
+          (port RDPNTR0
+            (direction INPUT))
+          (port WRPNTR2
+            (direction INPUT))
+          (port WRPNTR1
+            (direction INPUT))
+          (port WRPNTR0
+            (direction INPUT))
+          (port Q3
+            (direction OUTPUT))
+          (port Q2
+            (direction OUTPUT))
+          (port Q1
+            (direction OUTPUT))
+          (port Q0
+            (direction OUTPUT))
+          (port QWL
+            (direction OUTPUT)))))
+    (cell ODDRX2DQA
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port D3
+            (direction INPUT))
+          (port D2
+            (direction INPUT))
+          (port D1
+            (direction INPUT))
+          (port D0
+            (direction INPUT))
+          (port DQSW270
+            (direction INPUT))
+          (port SCLK
+            (direction INPUT))
+          (port ECLK
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port Q
+            (direction OUTPUT)))))
+    (cell ODDRX2DQSB
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port D3
+            (direction INPUT))
+          (port D2
+            (direction INPUT))
+          (port D1
+            (direction INPUT))
+          (port D0
+            (direction INPUT))
+          (port SCLK
+            (direction INPUT))
+          (port ECLK
+            (direction INPUT))
+          (port DQSW
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port Q
+            (direction OUTPUT)))))
+    (cell TSHX2DQA
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port T1
+            (direction INPUT))
+          (port T0
+            (direction INPUT))
+          (port SCLK
+            (direction INPUT))
+          (port ECLK
+            (direction INPUT))
+          (port DQSW270
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port Q
+            (direction OUTPUT)))))
+    (cell TSHX2DQSA
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port T1
+            (direction INPUT))
+          (port T0
+            (direction INPUT))
+          (port SCLK
+            (direction INPUT))
+          (port ECLK
+            (direction INPUT))
+          (port DQSW
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port Q
+            (direction OUTPUT)))))
+    (cell CLKDIVF
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port CLKI
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port ALIGNWD
+            (direction INPUT))
+          (port CDIVX
+            (direction OUTPUT)))))
+    (cell ECLKSYNCB
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port ECLKI
+            (direction INPUT))
+          (port STOP
+            (direction INPUT))
+          (port ECLKO
+            (direction OUTPUT)))))
+    (cell DQSBUFM
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port DQSI
+            (direction INPUT))
+          (port READ1
+            (direction INPUT))
+          (port READ0
+            (direction INPUT))
+          (port READCLKSEL2
+            (direction INPUT))
+          (port READCLKSEL1
+            (direction INPUT))
+          (port READCLKSEL0
+            (direction INPUT))
+          (port DDRDEL
+            (direction INPUT))
+          (port ECLK
+            (direction INPUT))
+          (port SCLK
+            (direction INPUT))
+          (port RST
+            (direction INPUT))
+          (port PAUSE
+            (direction INPUT))
+          (port DYNDELAY7
+            (direction INPUT))
+          (port DYNDELAY6
+            (direction INPUT))
+          (port DYNDELAY5
+            (direction INPUT))
+          (port DYNDELAY4
+            (direction INPUT))
+          (port DYNDELAY3
+            (direction INPUT))
+          (port DYNDELAY2
+            (direction INPUT))
+          (port DYNDELAY1
+            (direction INPUT))
+          (port DYNDELAY0
+            (direction INPUT))
+          (port RDLOADN
+            (direction INPUT))
+          (port RDMOVE
+            (direction INPUT))
+          (port RDDIRECTION
+            (direction INPUT))
+          (port WRLOADN
+            (direction INPUT))
+          (port WRMOVE
+            (direction INPUT))
+          (port WRDIRECTION
+            (direction INPUT))
+          (port DQSR90
+            (direction OUTPUT))
+          (port DQSW270
+            (direction OUTPUT))
+          (port DQSW
+            (direction OUTPUT))
+          (port RDPNTR2
+            (direction OUTPUT))
+          (port RDPNTR1
+            (direction OUTPUT))
+          (port RDPNTR0
+            (direction OUTPUT))
+          (port WRPNTR2
+            (direction OUTPUT))
+          (port WRPNTR1
+            (direction OUTPUT))
+          (port WRPNTR0
+            (direction OUTPUT))
+          (port DATAVALID
+            (direction OUTPUT))
+          (port BURSTDET
+            (direction OUTPUT))
+          (port RDCFLAG
+            (direction OUTPUT))
+          (port WRCFLAG
+            (direction OUTPUT)))))
+    (cell mem_sync
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port start_clk
+            (direction INPUT))
+          (port rst
+            (direction INPUT))
+          (port dll_lock
+            (direction INPUT))
+          (port pll_lock
+            (direction INPUT))
+          (port update
+            (direction INPUT))
+          (port pause
+            (direction OUTPUT))
+          (port stop
+            (direction OUTPUT))
+          (port freeze
+            (direction OUTPUT))
+          (port uddcntln
+            (direction OUTPUT))
+          (port dll_rst
+            (direction OUTPUT))
+          (port ddr_rst
+            (direction OUTPUT))
+          (port ready
+            (direction OUTPUT)))
+        (property NGD_DRC_MASK (integer 1))
+        (contents
+          (net ready
+            (joined
+              (portRef ready)))
+          (net ddr_rst
+            (joined
+              (portRef ddr_rst)))
+          (net dll_rst
+            (joined
+              (portRef dll_rst)))
+          (net uddcntln
+            (joined
+              (portRef uddcntln)))
+          (net freeze
+            (joined
+              (portRef freeze)))
+          (net stop
+            (joined
+              (portRef stop)))
+          (net pause
+            (joined
+              (portRef pause)))
+          (net update
+            (joined
+              (portRef update)))
+          (net pll_lock
+            (joined
+              (portRef pll_lock)))
+          (net dll_lock
+            (joined
+              (portRef dll_lock)))
+          (net rst
+            (joined
+              (portRef rst)))
+          (net start_clk
+            (joined
+              (portRef start_clk))))))
+    (cell ddr3l
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port burstdet_0
+            (direction OUTPUT))
+          (port clkop
+            (direction INPUT))
+          (port (array (rename datatri_0 "datatri_0(1:0)") 2)
+            (direction INPUT))
+          (port datavalid_0
+            (direction OUTPUT))
+          (port (array (rename dcntl "dcntl(7:0)") 8)
+            (direction OUTPUT))
+          (port dqs_0
+            (direction INOUT))
+          (port (array (rename dqso_0 "dqso_0(1:0)") 2)
+            (direction INPUT))
+          (port (array (rename dqstri_0 "dqstri_0(1:0)") 2)
+            (direction INPUT))
+          (port (array (rename dyndelay_0 "dyndelay_0(7:0)") 8)
+            (direction INPUT))
+          (port pause_data
+            (direction INPUT))
+          (port pll_lock
+            (direction INPUT))
+          (port (array (rename read_0 "read_0(1:0)") 2)
+            (direction INPUT))
+          (port (array (rename readclksel_0 "readclksel_0(2:0)") 3)
+            (direction INPUT))
+          (port ready
+            (direction OUTPUT))
+          (port sclk
+            (direction OUTPUT))
+          (port sync_clk
+            (direction INPUT))
+          (port sync_reset
+            (direction INPUT))
+          (port update
+            (direction INPUT))
+          (port (array (rename datain_0o "datain_0o(31:0)") 32)
+            (direction OUTPUT))
+          (port (array (rename dataout_0i "dataout_0i(31:0)") 32)
+            (direction INPUT))
+          (port (array (rename dq_0 "dq_0(7:0)") 8)
+            (direction INOUT))
+          (port (array (rename qwl_0 "qwl_0(7:0)") 8)
+            (direction OUTPUT)))
+        (property NGD_DRC_MASK (integer 1))
+        (contents
+          (instance OR2_t0
+            (viewRef view1 
+              (cellRef OR2)))
+          (instance Inst_mem_sync
+            (viewRef view1 
+              (cellRef mem_sync)))
+          (instance Inst9_TSHX2DQSA0
+            (viewRef view1 
+              (cellRef TSHX2DQSA)))
+          (instance Inst8_ODDRX2DQSB0
+            (viewRef view1 
+              (cellRef ODDRX2DQSB)))
+          (instance Inst7_TSHX2DQA0
+            (viewRef view1 
+              (cellRef TSHX2DQA)))
+          (instance Inst_ODDRX2DQA_0_7
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst_ODDRX2DQA_0_6
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst_ODDRX2DQA_0_5
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst_ODDRX2DQA_0_4
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst_ODDRX2DQA_0_3
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst_ODDRX2DQA_0_2
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst_ODDRX2DQA_0_1
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst_ODDRX2DQA_0_0
+            (viewRef view1 
+              (cellRef ODDRX2DQA)))
+          (instance Inst6_DQSBUFM0
+            (viewRef view1 
+              (cellRef DQSBUFM))
+            (property DQS_LO_DEL_VAL
+              (string "0"))
+            (property DQS_LO_DEL_ADJ
+              (string "FACTORYONLY"))
+            (property DQS_LI_DEL_VAL
+              (string "0"))
+            (property DQS_LI_DEL_ADJ
+              (string "FACTORYONLY")))
+          (instance Inst_IDDRX2DQA_0_7
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst_IDDRX2DQA_0_6
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst_IDDRX2DQA_0_5
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst_IDDRX2DQA_0_4
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst_IDDRX2DQA_0_3
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst_IDDRX2DQA_0_2
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst_IDDRX2DQA_0_1
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst_IDDRX2DQA_0_0
+            (viewRef view1 
+              (cellRef IDDRX2DQA)))
+          (instance Inst5_DELAYG7
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst5_DELAYG6
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst5_DELAYG5
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst5_DELAYG4
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst5_DELAYG3
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst5_DELAYG2
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst5_DELAYG1
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst5_DELAYG0
+            (viewRef view1 
+              (cellRef DELAYG))
+            (property DEL_VALUE
+              (string "0"))
+            (property DEL_MODE
+              (string "DQS_ALIGNED_X2")))
+          (instance Inst_DDRDLLA
+            (viewRef view1 
+              (cellRef DDRDLLA))
+            (property FORCE_MAX_DELAY
+              (string "NO")))
+          (instance scuba_vlo_inst
+            (viewRef view1 
+              (cellRef VLO)))
+          (instance Inst4_CLKDIVF
+            (viewRef view1 
+              (cellRef CLKDIVF))
+            (property DIV
+              (string "2.0")))
+          (instance Inst3_ECLKSYNCB
+            (viewRef view1 
+              (cellRef ECLKSYNCB)))
+          (instance Inst2_BB7
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst2_BB6
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst2_BB5
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst2_BB4
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst2_BB3
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst2_BB2
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst2_BB1
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst2_BB0
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135_I")))
+          (instance Inst1_BB
+            (viewRef view1 
+              (cellRef BB))
+            (property IO_TYPE
+              (string "SSTL135D_I")))
+          (net pause_sync
+            (joined
+              (portRef pause (instanceRef Inst_mem_sync))
+              (portRef B (instanceRef OR2_t0))))
+          (net dll_lock
+            (joined
+              (portRef dll_lock (instanceRef Inst_mem_sync))
+              (portRef LOCK (instanceRef Inst_DDRDLLA))))
+          (net wrcflag_0
+            (joined
+              (portRef WRCFLAG (instanceRef Inst6_DQSBUFM0))))
+          (net rdcflag_0
+            (joined
+              (portRef RDCFLAG (instanceRef Inst6_DQSBUFM0))))
+          (net dqsw0
+            (joined
+              (portRef DQSW (instanceRef Inst6_DQSBUFM0))
+              (portRef DQSW (instanceRef Inst9_TSHX2DQSA0))
+              (portRef DQSW (instanceRef Inst8_ODDRX2DQSB0))))
+          (net dqsw270_0
+            (joined
+              (portRef DQSW270 (instanceRef Inst6_DQSBUFM0))
+              (portRef DQSW270 (instanceRef Inst7_TSHX2DQA0))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef DQSW270 (instanceRef Inst_ODDRX2DQA_0_0))))
+          (net wrdirection_0
+            (joined
+              (portRef WRDIRECTION (instanceRef Inst6_DQSBUFM0))))
+          (net wrmove_0
+            (joined
+              (portRef WRMOVE (instanceRef Inst6_DQSBUFM0))))
+          (net wrloadn_0
+            (joined
+              (portRef WRLOADN (instanceRef Inst6_DQSBUFM0))))
+          (net rddirection_0
+            (joined
+              (portRef RDDIRECTION (instanceRef Inst6_DQSBUFM0))))
+          (net rdmove_0
+            (joined
+              (portRef RDMOVE (instanceRef Inst6_DQSBUFM0))))
+          (net rdloadn_0
+            (joined
+              (portRef RDLOADN (instanceRef Inst6_DQSBUFM0))))
+          (net pause
+            (joined
+              (portRef PAUSE (instanceRef Inst6_DQSBUFM0))
+              (portRef Z (instanceRef OR2_t0))))
+          (net wrpntr0_0
+            (joined
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef WRPNTR0 (instanceRef Inst6_DQSBUFM0))
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef WRPNTR0 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net wrpntr1_0
+            (joined
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef WRPNTR1 (instanceRef Inst6_DQSBUFM0))
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef WRPNTR1 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net wrpntr2_0
+            (joined
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef WRPNTR2 (instanceRef Inst6_DQSBUFM0))
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef WRPNTR2 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net rdpntr0_0
+            (joined
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef RDPNTR0 (instanceRef Inst6_DQSBUFM0))
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef RDPNTR0 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net rdpntr1_0
+            (joined
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef RDPNTR1 (instanceRef Inst6_DQSBUFM0))
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef RDPNTR1 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net rdpntr2_0
+            (joined
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef RDPNTR2 (instanceRef Inst6_DQSBUFM0))
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef RDPNTR2 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net dqsr90_0
+            (joined
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef DQSR90 (instanceRef Inst6_DQSBUFM0))
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef DQSR90 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net datain_t7
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG7))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_7))))
+          (net datain_t6
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG6))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_6))))
+          (net datain_t5
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG5))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_5))))
+          (net datain_t4
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG4))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_4))))
+          (net datain_t3
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG3))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_3))))
+          (net datain_t2
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG2))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_2))))
+          (net datain_t1
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG1))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net datain_t0
+            (joined
+              (portRef Z (instanceRef Inst5_DELAYG0))
+              (portRef D (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net ddrdel
+            (joined
+              (portRef DDRDEL (instanceRef Inst_DDRDLLA))
+              (portRef DDRDEL (instanceRef Inst6_DQSBUFM0))))
+          (net freeze
+            (joined
+              (portRef FREEZE (instanceRef Inst_DDRDLLA))
+              (portRef freeze (instanceRef Inst_mem_sync))))
+          (net uddcntln
+            (joined
+              (portRef UDDCNTLN (instanceRef Inst_DDRDLLA))
+              (portRef uddcntln (instanceRef Inst_mem_sync))))
+          (net dll_reset
+            (joined
+              (portRef RST (instanceRef Inst_DDRDLLA))
+              (portRef dll_rst (instanceRef Inst_mem_sync))))
+          (net scuba_vlo
+            (joined
+              (portRef Z (instanceRef scuba_vlo_inst))
+              (portRef D0 (instanceRef Inst8_ODDRX2DQSB0))
+              (portRef D2 (instanceRef Inst8_ODDRX2DQSB0))
+              (portRef ALIGNWD (instanceRef Inst4_CLKDIVF))))
+          (net reset
+            (joined
+              (portRef RST (instanceRef Inst4_CLKDIVF))
+              (portRef ddr_rst (instanceRef Inst_mem_sync))
+              (portRef RST (instanceRef Inst9_TSHX2DQSA0))
+              (portRef RST (instanceRef Inst8_ODDRX2DQSB0))
+              (portRef RST (instanceRef Inst7_TSHX2DQA0))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef RST (instanceRef Inst_ODDRX2DQA_0_0))
+              (portRef RST (instanceRef Inst6_DQSBUFM0))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_1))
+              (portRef RST (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net eclko
+            (joined
+              (portRef ECLKO (instanceRef Inst3_ECLKSYNCB))
+              (portRef ECLK (instanceRef Inst9_TSHX2DQSA0))
+              (portRef ECLK (instanceRef Inst8_ODDRX2DQSB0))
+              (portRef ECLK (instanceRef Inst7_TSHX2DQA0))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef ECLK (instanceRef Inst_ODDRX2DQA_0_0))
+              (portRef ECLK (instanceRef Inst6_DQSBUFM0))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_1))
+              (portRef ECLK (instanceRef Inst_IDDRX2DQA_0_0))
+              (portRef CLK (instanceRef Inst_DDRDLLA))
+              (portRef CLKI (instanceRef Inst4_CLKDIVF))))
+          (net stop
+            (joined
+              (portRef STOP (instanceRef Inst3_ECLKSYNCB))
+              (portRef stop (instanceRef Inst_mem_sync))))
+          (net dqso1_0
+            (joined
+              (portRef D3 (instanceRef Inst8_ODDRX2DQSB0))
+              (portRef (member dqso_0 0))))
+          (net dqso0_0
+            (joined
+              (portRef D1 (instanceRef Inst8_ODDRX2DQSB0))
+              (portRef (member dqso_0 1))))
+          (net dqstri1_0
+            (joined
+              (portRef T1 (instanceRef Inst9_TSHX2DQSA0))
+              (portRef (member dqstri_0 0))))
+          (net dqstri0_0
+            (joined
+              (portRef T0 (instanceRef Inst9_TSHX2DQSA0))
+              (portRef (member dqstri_0 1))))
+          (net datatri1_0
+            (joined
+              (portRef T1 (instanceRef Inst7_TSHX2DQA0))
+              (portRef (member datatri_0 0))))
+          (net datatri0_0
+            (joined
+              (portRef T0 (instanceRef Inst7_TSHX2DQA0))
+              (portRef (member datatri_0 1))))
+          (net read1_0
+            (joined
+              (portRef READ1 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member read_0 0))))
+          (net read0_0
+            (joined
+              (portRef READ0 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member read_0 1))))
+          (net dyndelay7_0
+            (joined
+              (portRef DYNDELAY7 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 0))))
+          (net dyndelay6_0
+            (joined
+              (portRef DYNDELAY6 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 1))))
+          (net dyndelay5_0
+            (joined
+              (portRef DYNDELAY5 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 2))))
+          (net dyndelay4_0
+            (joined
+              (portRef DYNDELAY4 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 3))))
+          (net dyndelay3_0
+            (joined
+              (portRef DYNDELAY3 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 4))))
+          (net dyndelay2_0
+            (joined
+              (portRef DYNDELAY2 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 5))))
+          (net dyndelay1_0
+            (joined
+              (portRef DYNDELAY1 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 6))))
+          (net dyndelay0_0
+            (joined
+              (portRef DYNDELAY0 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member dyndelay_0 7))))
+          (net readclksel2_0
+            (joined
+              (portRef READCLKSEL2 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member readclksel_0 0))))
+          (net readclksel1_0
+            (joined
+              (portRef READCLKSEL1 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member readclksel_0 1))))
+          (net readclksel0_0
+            (joined
+              (portRef READCLKSEL0 (instanceRef Inst6_DQSBUFM0))
+              (portRef (member readclksel_0 2))))
+          (net dd7
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef (member dataout_0i 0))))
+          (net dd6
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef (member dataout_0i 1))))
+          (net dd5
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef (member dataout_0i 2))))
+          (net dd4
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef (member dataout_0i 3))))
+          (net dd3
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef (member dataout_0i 4))))
+          (net dd2
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef (member dataout_0i 5))))
+          (net dd1
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef (member dataout_0i 6))))
+          (net dd0
+            (joined
+              (portRef D3 (instanceRef Inst_ODDRX2DQA_0_0))
+              (portRef (member dataout_0i 7))))
+          (net dc7
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef (member dataout_0i 8))))
+          (net dc6
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef (member dataout_0i 9))))
+          (net dc5
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef (member dataout_0i 10))))
+          (net dc4
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef (member dataout_0i 11))))
+          (net dc3
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef (member dataout_0i 12))))
+          (net dc2
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef (member dataout_0i 13))))
+          (net dc1
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef (member dataout_0i 14))))
+          (net dc0
+            (joined
+              (portRef D2 (instanceRef Inst_ODDRX2DQA_0_0))
+              (portRef (member dataout_0i 15))))
+          (net db7
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef (member dataout_0i 16))))
+          (net db6
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef (member dataout_0i 17))))
+          (net db5
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef (member dataout_0i 18))))
+          (net db4
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef (member dataout_0i 19))))
+          (net db3
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef (member dataout_0i 20))))
+          (net db2
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef (member dataout_0i 21))))
+          (net db1
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef (member dataout_0i 22))))
+          (net db0
+            (joined
+              (portRef D1 (instanceRef Inst_ODDRX2DQA_0_0))
+              (portRef (member dataout_0i 23))))
+          (net da7
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef (member dataout_0i 24))))
+          (net da6
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef (member dataout_0i 25))))
+          (net da5
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef (member dataout_0i 26))))
+          (net da4
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef (member dataout_0i 27))))
+          (net da3
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef (member dataout_0i 28))))
+          (net da2
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef (member dataout_0i 29))))
+          (net da1
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef (member dataout_0i 30))))
+          (net da0
+            (joined
+              (portRef D0 (instanceRef Inst_ODDRX2DQA_0_0))
+              (portRef (member dataout_0i 31))))
+          (net dqin_t7
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG7))
+              (portRef O (instanceRef Inst2_BB7))))
+          (net dqin_t6
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG6))
+              (portRef O (instanceRef Inst2_BB6))))
+          (net dqin_t5
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG5))
+              (portRef O (instanceRef Inst2_BB5))))
+          (net dqin_t4
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG4))
+              (portRef O (instanceRef Inst2_BB4))))
+          (net dqin_t3
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG3))
+              (portRef O (instanceRef Inst2_BB3))))
+          (net dqin_t2
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG2))
+              (portRef O (instanceRef Inst2_BB2))))
+          (net dqin_t1
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG1))
+              (portRef O (instanceRef Inst2_BB1))))
+          (net dqin_t0
+            (joined
+              (portRef A (instanceRef Inst5_DELAYG0))
+              (portRef O (instanceRef Inst2_BB0))))
+          (net buf_dq_0t7
+            (joined
+              (portRef T (instanceRef Inst2_BB7))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o7
+            (joined
+              (portRef I (instanceRef Inst2_BB7))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_7))))
+          (net buf_dq_0t6
+            (joined
+              (portRef T (instanceRef Inst2_BB6))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o6
+            (joined
+              (portRef I (instanceRef Inst2_BB6))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_6))))
+          (net buf_dq_0t5
+            (joined
+              (portRef T (instanceRef Inst2_BB5))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o5
+            (joined
+              (portRef I (instanceRef Inst2_BB5))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_5))))
+          (net buf_dq_0t4
+            (joined
+              (portRef T (instanceRef Inst2_BB4))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o4
+            (joined
+              (portRef I (instanceRef Inst2_BB4))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_4))))
+          (net buf_dq_0t3
+            (joined
+              (portRef T (instanceRef Inst2_BB3))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o3
+            (joined
+              (portRef I (instanceRef Inst2_BB3))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_3))))
+          (net buf_dq_0t2
+            (joined
+              (portRef T (instanceRef Inst2_BB2))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o2
+            (joined
+              (portRef I (instanceRef Inst2_BB2))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_2))))
+          (net buf_dq_0t1
+            (joined
+              (portRef T (instanceRef Inst2_BB1))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o1
+            (joined
+              (portRef I (instanceRef Inst2_BB1))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_1))))
+          (net buf_dq_0t0
+            (joined
+              (portRef T (instanceRef Inst2_BB0))
+              (portRef Q (instanceRef Inst7_TSHX2DQA0))))
+          (net buf_dq_0o0
+            (joined
+              (portRef I (instanceRef Inst2_BB0))
+              (portRef Q (instanceRef Inst_ODDRX2DQA_0_0))))
+          (net dqsin0
+            (joined
+              (portRef DQSI (instanceRef Inst6_DQSBUFM0))
+              (portRef O (instanceRef Inst1_BB))))
+          (net buf_dqs_0t
+            (joined
+              (portRef T (instanceRef Inst1_BB))
+              (portRef Q (instanceRef Inst9_TSHX2DQSA0))))
+          (net buf_dqs_0o
+            (joined
+              (portRef I (instanceRef Inst1_BB))
+              (portRef Q (instanceRef Inst8_ODDRX2DQSB0))))
+          (net lock_chk
+            (joined
+              (portRef pll_lock (instanceRef Inst_mem_sync))
+              (portRef pll_lock)))
+          (net qwl_07
+            (joined
+              (portRef (member qwl_0 0))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_7))))
+          (net qwl_06
+            (joined
+              (portRef (member qwl_0 1))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_6))))
+          (net qwl_05
+            (joined
+              (portRef (member qwl_0 2))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_5))))
+          (net qwl_04
+            (joined
+              (portRef (member qwl_0 3))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_4))))
+          (net qwl_03
+            (joined
+              (portRef (member qwl_0 4))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_3))))
+          (net qwl_02
+            (joined
+              (portRef (member qwl_0 5))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_2))))
+          (net qwl_01
+            (joined
+              (portRef (member qwl_0 6))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net qwl_00
+            (joined
+              (portRef (member qwl_0 7))
+              (portRef QWL (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net dq_07
+            (joined
+              (portRef (member dq_0 0))
+              (portRef B (instanceRef Inst2_BB7))))
+          (net dq_06
+            (joined
+              (portRef (member dq_0 1))
+              (portRef B (instanceRef Inst2_BB6))))
+          (net dq_05
+            (joined
+              (portRef (member dq_0 2))
+              (portRef B (instanceRef Inst2_BB5))))
+          (net dq_04
+            (joined
+              (portRef (member dq_0 3))
+              (portRef B (instanceRef Inst2_BB4))))
+          (net dq_03
+            (joined
+              (portRef (member dq_0 4))
+              (portRef B (instanceRef Inst2_BB3))))
+          (net dq_02
+            (joined
+              (portRef (member dq_0 5))
+              (portRef B (instanceRef Inst2_BB2))))
+          (net dq_01
+            (joined
+              (portRef (member dq_0 6))
+              (portRef B (instanceRef Inst2_BB1))))
+          (net dq_00
+            (joined
+              (portRef (member dq_0 7))
+              (portRef B (instanceRef Inst2_BB0))))
+          (net datain_0o31
+            (joined
+              (portRef (member datain_0o 0))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_7))))
+          (net datain_0o30
+            (joined
+              (portRef (member datain_0o 1))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_6))))
+          (net datain_0o29
+            (joined
+              (portRef (member datain_0o 2))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_5))))
+          (net datain_0o28
+            (joined
+              (portRef (member datain_0o 3))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_4))))
+          (net datain_0o27
+            (joined
+              (portRef (member datain_0o 4))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_3))))
+          (net datain_0o26
+            (joined
+              (portRef (member datain_0o 5))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_2))))
+          (net datain_0o25
+            (joined
+              (portRef (member datain_0o 6))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net datain_0o24
+            (joined
+              (portRef (member datain_0o 7))
+              (portRef Q3 (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net datain_0o23
+            (joined
+              (portRef (member datain_0o 8))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_7))))
+          (net datain_0o22
+            (joined
+              (portRef (member datain_0o 9))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_6))))
+          (net datain_0o21
+            (joined
+              (portRef (member datain_0o 10))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_5))))
+          (net datain_0o20
+            (joined
+              (portRef (member datain_0o 11))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_4))))
+          (net datain_0o19
+            (joined
+              (portRef (member datain_0o 12))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_3))))
+          (net datain_0o18
+            (joined
+              (portRef (member datain_0o 13))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_2))))
+          (net datain_0o17
+            (joined
+              (portRef (member datain_0o 14))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net datain_0o16
+            (joined
+              (portRef (member datain_0o 15))
+              (portRef Q2 (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net datain_0o15
+            (joined
+              (portRef (member datain_0o 16))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_7))))
+          (net datain_0o14
+            (joined
+              (portRef (member datain_0o 17))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_6))))
+          (net datain_0o13
+            (joined
+              (portRef (member datain_0o 18))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_5))))
+          (net datain_0o12
+            (joined
+              (portRef (member datain_0o 19))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_4))))
+          (net datain_0o11
+            (joined
+              (portRef (member datain_0o 20))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_3))))
+          (net datain_0o10
+            (joined
+              (portRef (member datain_0o 21))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_2))))
+          (net datain_0o9
+            (joined
+              (portRef (member datain_0o 22))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net datain_0o8
+            (joined
+              (portRef (member datain_0o 23))
+              (portRef Q1 (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net datain_0o7
+            (joined
+              (portRef (member datain_0o 24))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_7))))
+          (net datain_0o6
+            (joined
+              (portRef (member datain_0o 25))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_6))))
+          (net datain_0o5
+            (joined
+              (portRef (member datain_0o 26))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_5))))
+          (net datain_0o4
+            (joined
+              (portRef (member datain_0o 27))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_4))))
+          (net datain_0o3
+            (joined
+              (portRef (member datain_0o 28))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_3))))
+          (net datain_0o2
+            (joined
+              (portRef (member datain_0o 29))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_2))))
+          (net datain_0o1
+            (joined
+              (portRef (member datain_0o 30))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_1))))
+          (net datain_0o0
+            (joined
+              (portRef (member datain_0o 31))
+              (portRef Q0 (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net update
+            (joined
+              (portRef update)
+              (portRef update (instanceRef Inst_mem_sync))))
+          (net sync_reset
+            (joined
+              (portRef sync_reset)
+              (portRef rst (instanceRef Inst_mem_sync))))
+          (net sync_clk
+            (joined
+              (portRef sync_clk)
+              (portRef start_clk (instanceRef Inst_mem_sync))))
+          (net sclk
+            (joined
+              (portRef sclk)
+              (portRef CDIVX (instanceRef Inst4_CLKDIVF))
+              (portRef SCLK (instanceRef Inst9_TSHX2DQSA0))
+              (portRef SCLK (instanceRef Inst8_ODDRX2DQSB0))
+              (portRef SCLK (instanceRef Inst7_TSHX2DQA0))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_7))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_6))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_5))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_4))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_3))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_2))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_1))
+              (portRef SCLK (instanceRef Inst_ODDRX2DQA_0_0))
+              (portRef SCLK (instanceRef Inst6_DQSBUFM0))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_7))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_6))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_5))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_4))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_3))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_2))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_1))
+              (portRef SCLK (instanceRef Inst_IDDRX2DQA_0_0))))
+          (net ready
+            (joined
+              (portRef ready)
+              (portRef ready (instanceRef Inst_mem_sync))))
+          (net pause_data
+            (joined
+              (portRef pause_data)
+              (portRef A (instanceRef OR2_t0))))
+          (net dqs_0
+            (joined
+              (portRef dqs_0)
+              (portRef B (instanceRef Inst1_BB))))
+          (net dcntl7
+            (joined
+              (portRef (member dcntl 0))
+              (portRef DCNTL7 (instanceRef Inst_DDRDLLA))))
+          (net dcntl6
+            (joined
+              (portRef (member dcntl 1))
+              (portRef DCNTL6 (instanceRef Inst_DDRDLLA))))
+          (net dcntl5
+            (joined
+              (portRef (member dcntl 2))
+              (portRef DCNTL5 (instanceRef Inst_DDRDLLA))))
+          (net dcntl4
+            (joined
+              (portRef (member dcntl 3))
+              (portRef DCNTL4 (instanceRef Inst_DDRDLLA))))
+          (net dcntl3
+            (joined
+              (portRef (member dcntl 4))
+              (portRef DCNTL3 (instanceRef Inst_DDRDLLA))))
+          (net dcntl2
+            (joined
+              (portRef (member dcntl 5))
+              (portRef DCNTL2 (instanceRef Inst_DDRDLLA))))
+          (net dcntl1
+            (joined
+              (portRef (member dcntl 6))
+              (portRef DCNTL1 (instanceRef Inst_DDRDLLA))))
+          (net dcntl0
+            (joined
+              (portRef (member dcntl 7))
+              (portRef DCNTL0 (instanceRef Inst_DDRDLLA))))
+          (net datavalid_0
+            (joined
+              (portRef datavalid_0)
+              (portRef DATAVALID (instanceRef Inst6_DQSBUFM0))))
+          (net clkop
+            (joined
+              (portRef clkop)
+              (portRef ECLKI (instanceRef Inst3_ECLKSYNCB))))
+          (net burstdet_0
+            (joined
+              (portRef burstdet_0)
+              (portRef BURSTDET (instanceRef Inst6_DQSBUFM0))))))))
+  (design ddr3l
+    (cellRef ddr3l
+      (libraryRef ORCLIB)))
+)

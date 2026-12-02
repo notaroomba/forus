@@ -1,0 +1,24 @@
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net reset has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_109 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_110 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_111 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_112 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_113 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net Inst_mem_sync.N_114 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_381 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_383 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_385 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_387 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_389 has multiple drivers .
+@W: BN161 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Net N_391 has multiple drivers .
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":983:14:983:28|Blackbox ECLKSYNCB is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":980:12:980:24|Blackbox CLKDIVF is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":972:12:972:23|Blackbox DDRDLLA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":969:11:969:23|Blackbox DELAYG is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":902:14:902:31|Blackbox IDDRX2DQA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":814:12:814:25|Blackbox DQSBUFM is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":790:14:790:31|Blackbox ODDRX2DQA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":742:13:742:27|Blackbox TSHX2DQA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":735:15:735:32|Blackbox ODDRX2DQSB is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":728:14:728:30|Blackbox TSHX2DQSA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT420 |Found inferred clock ddr3l|sync_clk with period 2.83ns. Please declare a user-defined clock on port sync_clk.

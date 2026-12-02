@@ -1,0 +1,7 @@
+C:\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe  -link  -multisrs  C:\Users\kg5in\Documents\GitHub\forus\lattice\impl1\synwork\impl1_comp.srs  -osyn  C:\Users\kg5in\Documents\GitHub\forus\lattice\impl1\synwork\impl1_mult.srs  -log  C:\Users\kg5in\Documents\GitHub\forus\lattice\impl1\synlog\impl1_multi_srs_gen.srr 
+relcom:..\..\..\..\..\..\..\..\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe -link -multisrs ..\synwork\impl1_comp.srs -osyn ..\synwork\impl1_mult.srs -log ..\synlog\impl1_multi_srs_gen.srr
+rc:0 success:1 runtime:1
+file:..\synwork\impl1_comp.srs|io:i|time:1796249532|size:18027|exec:0|csum:1CB7B89CB106A85947511D8A8FA8CF63
+file:..\synwork\impl1_mult.srs|io:o|time:1796249533|size:13742|exec:0|csum:
+file:..\synlog\impl1_multi_srs_gen.srr|io:o|time:1796249533|size:1341|exec:0|csum:
+file:..\..\..\..\..\..\..\..\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe|io:i|time:1727134362|size:10549248|exec:1|csum:D91EA53737F6BC51A484A15DD0EB29F5

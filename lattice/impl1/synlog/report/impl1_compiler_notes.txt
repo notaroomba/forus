@@ -1,0 +1,26 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N: CG346 :"C:\Users\kg5in\Documents\GitHub\forus\lattice\ddr3l\ddr3l.v":155:34:155:42|Read full_case directive.
+@N: CG347 :"C:\Users\kg5in\Documents\GitHub\forus\lattice\ddr3l\ddr3l.v":155:44:155:56|Read a parallel_case directive.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":656:7:656:9|Synthesizing module OR2 in library work.
+@N: CG364 :"C:\Users\kg5in\Documents\GitHub\forus\lattice\ddr3l\ddr3l.v":30:7:30:19|Synthesizing module ddr3lmem_sync in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1677:7:1677:15|Synthesizing module TSHX2DQSA in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1690:7:1690:16|Synthesizing module ODDRX2DQSB in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1670:7:1670:14|Synthesizing module TSHX2DQA in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1684:7:1684:15|Synthesizing module ODDRX2DQA in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1595:7:1595:13|Synthesizing module DQSBUFM in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1639:7:1639:15|Synthesizing module IDDRX2DQA in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1580:7:1580:12|Synthesizing module DELAYG in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1608:7:1608:13|Synthesizing module DDRDLLA in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":761:7:761:9|Synthesizing module VLO in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1534:7:1534:13|Synthesizing module CLKDIVF in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":1558:7:1558:15|Synthesizing module ECLKSYNCB in library work.
+@N: CG364 :"C:\lscc\diamond\3.14\synpbase\lib\lucent\ecp5u.v":55:7:55:8|Synthesizing module BB in library work.
+@N: CG364 :"C:\Users\kg5in\Documents\GitHub\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Synthesizing module ddr3l in library work.
+@N: CL201 :"C:\Users\kg5in\Documents\GitHub\forus\lattice\ddr3l\ddr3l.v":135:0:135:5|Trying to extract state machine for register flag.
+@N|Running in 64-bit mode
+@N: NF107 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Selected library: work cell: ddr3l view verilog as top level
+@N: NF107 :"c:\users\kg5in\documents\github\forus\lattice\ddr3l\ddr3l.v":335:7:335:11|Selected library: work cell: ddr3l view verilog as top level
+
